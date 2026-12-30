@@ -1,0 +1,3965 @@
+[
+ {
+  "chapter": "内容654",
+  "fin": 0,
+  "kid": 2901643291,
+  "mid": "37863528464385231322178602",
+  "name": "内容770",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容771",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 90298800,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容655",
+  "fin": 0,
+  "kid": 4581178178,
+  "mid": "9469345532979693481685444",
+  "name": "内容772",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容773",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容774",
+      "name": "A"
+     },
+     {
+      "description": "内容775",
+      "name": "B"
+     },
+     {
+      "description": "内容776",
+      "name": "C"
+     },
+     {
+      "description": "内容777",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 29603444,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容652",
+  "fin": 0,
+  "kid": 3816086351,
+  "mid": "50661556696792518322793967",
+  "name": "内容778",
+  "qcount": 2,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容779",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 2,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容780",
+      "name": "A"
+     },
+     {
+      "description": "内容781",
+      "name": "B"
+     },
+     {
+      "description": "内容782",
+      "name": "C"
+     },
+     {
+      "description": "内容783",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 95413450,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   },
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容784",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 2,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 36745507,
+    "startTime": 1800,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容653",
+  "fin": 0,
+  "kid": 4580094583,
+  "mid": "8425686776644646036533722",
+  "name": "内容785",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容786",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容787",
+      "name": "A"
+     },
+     {
+      "description": "内容788",
+      "name": "B"
+     },
+     {
+      "description": "内容789",
+      "name": "C"
+     },
+     {
+      "description": "内容790",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 39163210,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容651",
+  "fin": 0,
+  "kid": 8380841928,
+  "mid": "14694693095332986730812314",
+  "name": "内容791",
+  "qcount": 2,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容792",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 2,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容793",
+      "name": "A"
+     },
+     {
+      "description": "内容794",
+      "name": "B"
+     },
+     {
+      "description": "内容795",
+      "name": "C"
+     },
+     {
+      "description": "内容796",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 36028326,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   },
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容797",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 2,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 78030706,
+    "startTime": 1800,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容636",
+  "fin": 0,
+  "kid": 6559835973,
+  "mid": "6877617828063610259796561",
+  "name": "内容798",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容799",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容800",
+      "name": "A"
+     },
+     {
+      "description": "内容801",
+      "name": "B"
+     },
+     {
+      "description": "内容802",
+      "name": "C"
+     },
+     {
+      "description": "内容803",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 13219018,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容637",
+  "fin": 0,
+  "kid": 5522439327,
+  "mid": "1394991813701016853482757",
+  "name": "内容804",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容805",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容806",
+      "name": "A"
+     },
+     {
+      "description": "内容807",
+      "name": "B"
+     },
+     {
+      "description": "内容808",
+      "name": "C"
+     },
+     {
+      "description": "内容809",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 80207426,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容634",
+  "fin": 0,
+  "kid": 4160472561,
+  "mid": "82734426204826405624669609",
+  "name": "内容810",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容811",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容812",
+      "name": "A"
+     },
+     {
+      "description": "内容813",
+      "name": "B"
+     },
+     {
+      "description": "内容814",
+      "name": "C"
+     },
+     {
+      "description": "内容815",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 32039357,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容628",
+  "fin": 0,
+  "kid": 5680120352,
+  "mid": "8436201261386061240503293",
+  "name": "内容816",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容817",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容818",
+      "name": "A"
+     },
+     {
+      "description": "内容819",
+      "name": "B"
+     },
+     {
+      "description": "内容820",
+      "name": "C"
+     },
+     {
+      "description": "内容821",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 53141992,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容627",
+  "fin": 0,
+  "kid": 4502657701,
+  "mid": "63142631939380158137850311",
+  "name": "内容822",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容823",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容824",
+      "name": "A"
+     },
+     {
+      "description": "内容825",
+      "name": "B"
+     },
+     {
+      "description": "内容826",
+      "name": "C"
+     },
+     {
+      "description": "内容827",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 16734327,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容615",
+  "fin": 0,
+  "kid": 1666392183,
+  "mid": "7547812928899841977675419",
+  "name": "内容828",
+  "qcount": 2,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容829",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 2,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容830",
+      "name": "A"
+     },
+     {
+      "description": "内容831",
+      "name": "B"
+     },
+     {
+      "description": "内容832",
+      "name": "C"
+     },
+     {
+      "description": "内容833",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 43464072,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   },
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容834",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 2,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 90367167,
+    "startTime": 1800,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容614",
+  "fin": 0,
+  "kid": 6682066520,
+  "mid": "9746189285341731216734784",
+  "name": "内容835",
+  "qcount": 3,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容836",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 3,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容837",
+      "name": "A"
+     },
+     {
+      "description": "内容838",
+      "name": "B"
+     },
+     {
+      "description": "内容839",
+      "name": "C"
+     },
+     {
+      "description": "内容840",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 22393293,
+    "startTime": 900,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   },
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容841",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 3,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容842",
+      "name": "A"
+     },
+     {
+      "description": "内容843",
+      "name": "B"
+     },
+     {
+      "description": "内容844",
+      "name": "C"
+     },
+     {
+      "description": "内容845",
+      "name": "D"
+     }
+    ],
+    "questionType": "多选题",
+    "resourceId": 11186334,
+    "startTime": 1800,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   },
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容846",
+    "eBendPoint": "",
+    "eBstartPoint": "",
+    "endTime": 0,
+    "errorBack": 1,
+    "errorBackTime": 5,
+    "errorContinue": 1,
+    "errorMustBack": 0,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 3,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 33888684,
+    "startTime": 2700,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容622",
+  "fin": 0,
+  "kid": 7197964278,
+  "mid": "1736016273477327472322567",
+  "name": "内容847",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容848",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 66713032,
+    "startTime": 261,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容623",
+  "fin": 0,
+  "kid": 8183554695,
+  "mid": "86473502830406415774896362",
+  "name": "内容849",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容850",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 63518020,
+    "startTime": 243,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容620",
+  "fin": 0,
+  "kid": 2299230550,
+  "mid": "2690738878413782360348739",
+  "name": "内容851",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容852",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 59104489,
+    "startTime": 377,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容621",
+  "fin": 0,
+  "kid": 2640628820,
+  "mid": "34987381480685640137703006",
+  "name": "内容853",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容854",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 24774542,
+    "startTime": 228,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容619",
+  "fin": 0,
+  "kid": 1208141844,
+  "mid": "4844985875751067054915864",
+  "name": "内容855",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容856",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 89808148,
+    "startTime": 588,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容633",
+  "fin": 0,
+  "kid": 9883299611,
+  "mid": "430520224334838989249205",
+  "name": "内容857",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容858",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 36509912,
+    "startTime": 109,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容642",
+  "fin": 0,
+  "kid": 3957626950,
+  "mid": "6296514302348599187520042",
+  "name": "内容859",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容860",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 64376793,
+    "startTime": 262,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容632",
+  "fin": 0,
+  "kid": 2375014623,
+  "mid": "103374108378409157440081",
+  "name": "内容861",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容862",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 22659213,
+    "startTime": 272,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容631",
+  "fin": 0,
+  "kid": 4694242342,
+  "mid": "90065852969714251521827275",
+  "name": "内容863",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容864",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 58991121,
+    "startTime": 344,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容641",
+  "fin": 0,
+  "kid": 3832407618,
+  "mid": "3523690160268352926142580",
+  "name": "内容865",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容866",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 20741520,
+    "startTime": 350,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容618",
+  "fin": 0,
+  "kid": 1229260342,
+  "mid": "97768819982650450877845355",
+  "name": "内容867",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容868",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 15316407,
+    "startTime": 342,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容640",
+  "fin": 0,
+  "kid": 2798773152,
+  "mid": "3519904407632376823383368",
+  "name": "内容869",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容870",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 86385198,
+    "startTime": 222,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容639",
+  "fin": 0,
+  "kid": 7717684818,
+  "mid": "1968732218783686101862405",
+  "name": "内容871",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容872",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 12430268,
+    "startTime": 76,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "591017525"
+ },
+ {
+  "chapter": "内容741",
+  "fin": 0,
+  "kid": 8061566265,
+  "mid": "49092364109756629056543578",
+  "name": "内容873",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容874",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容875",
+      "name": "A"
+     },
+     {
+      "description": "内容876",
+      "name": "B"
+     },
+     {
+      "description": "内容877",
+      "name": "C"
+     },
+     {
+      "description": "内容878",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 83340844,
+    "startTime": 660,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容738",
+  "fin": 0,
+  "kid": 8458446855,
+  "mid": "6130585569704325646804546",
+  "name": "内容879",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容880",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 84131218,
+    "startTime": 849,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容739",
+  "fin": 0,
+  "kid": 2078897207,
+  "mid": "6186878120894615254694484",
+  "name": "内容881",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容882",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 15649065,
+    "startTime": 745,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容735",
+  "fin": 0,
+  "kid": 5532659250,
+  "mid": "9371654403423181270366622",
+  "name": "内容883",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容884",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 97461743,
+    "startTime": 512,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容737",
+  "fin": 0,
+  "kid": 2619233759,
+  "mid": "15159353761427019722473741",
+  "name": "内容885",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容886",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 81559807,
+    "startTime": 865,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容733",
+  "fin": 0,
+  "kid": 7422096289,
+  "mid": "2362889769776454878429853",
+  "name": "内容887",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容888",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 23946519,
+    "startTime": 222,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容734",
+  "fin": 0,
+  "kid": 3056436307,
+  "mid": "94649291864242350306796534",
+  "name": "内容889",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容890",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 16355179,
+    "startTime": 880,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容730",
+  "fin": 0,
+  "kid": 8332506438,
+  "mid": "16357937274646916173399093",
+  "name": "内容891",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容892",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 48844348,
+    "startTime": 266,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容731",
+  "fin": 0,
+  "kid": 7565269649,
+  "mid": "3528356261530473531067180",
+  "name": "内容893",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容894",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 82556410,
+    "startTime": 373,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容728",
+  "fin": 0,
+  "kid": 2233256739,
+  "mid": "9010451027298440457911497",
+  "name": "内容895",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容896",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 39257973,
+    "startTime": 464,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容729",
+  "fin": 0,
+  "kid": 1140568947,
+  "mid": "97433733755823838242534016",
+  "name": "内容897",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容898",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 96163368,
+    "startTime": 220,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容725",
+  "fin": 0,
+  "kid": 9474138320,
+  "mid": "8420053161084614369393019",
+  "name": "内容899",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容900",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 80087001,
+    "startTime": 345,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容727",
+  "fin": 0,
+  "kid": 3072157026,
+  "mid": "2535354449840230395623962",
+  "name": "内容901",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容902",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 19657469,
+    "startTime": 184,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容723",
+  "fin": 0,
+  "kid": 7460813483,
+  "mid": "4509297150257164582648961",
+  "name": "内容903",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容904",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 70947641,
+    "startTime": 341,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容724",
+  "fin": 0,
+  "kid": 9394039544,
+  "mid": "3400773738112694815972681",
+  "name": "内容905",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容906",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 31550190,
+    "startTime": 528,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容721",
+  "fin": 0,
+  "kid": 2828483101,
+  "mid": "589043941574217405263457",
+  "name": "内容907",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容908",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 91601387,
+    "startTime": 217,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容722",
+  "fin": 0,
+  "kid": 4420696308,
+  "mid": "82986155460426233944096401",
+  "name": "内容909",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容910",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容911",
+      "name": "A"
+     },
+     {
+      "description": "内容912",
+      "name": "B"
+     },
+     {
+      "description": "内容913",
+      "name": "C"
+     },
+     {
+      "description": "内容914",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 83975289,
+    "startTime": 632,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容719",
+  "fin": 0,
+  "kid": 7368536363,
+  "mid": "1505960815906420544419587",
+  "name": "内容915",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容916",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 79995835,
+    "startTime": 283,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容720",
+  "fin": 0,
+  "kid": 7195235923,
+  "mid": "7686172541842126941177837",
+  "name": "内容917",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容918",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 79024708,
+    "startTime": 384,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容716",
+  "fin": 0,
+  "kid": 9118026906,
+  "mid": "46041457133327904431491239",
+  "name": "内容919",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容920",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容921",
+      "name": "A"
+     },
+     {
+      "description": "内容922",
+      "name": "B"
+     },
+     {
+      "description": "内容923",
+      "name": "C"
+     },
+     {
+      "description": "内容924",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 35555697,
+    "startTime": 255,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容718",
+  "fin": 0,
+  "kid": 9395003215,
+  "mid": "5264488728648675984192110",
+  "name": "内容925",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容926",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容927",
+      "name": "A"
+     },
+     {
+      "description": "内容928",
+      "name": "B"
+     },
+     {
+      "description": "内容929",
+      "name": "C"
+     },
+     {
+      "description": "内容930",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 74122241,
+    "startTime": 600,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容714",
+  "fin": 0,
+  "kid": 1039819822,
+  "mid": "14827433677804685333874664",
+  "name": "内容931",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容932",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 93777820,
+    "startTime": 345,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容715",
+  "fin": 0,
+  "kid": 2815955394,
+  "mid": "21614225941209117430605565",
+  "name": "内容933",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容934",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 37535593,
+    "startTime": 444,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容711",
+  "fin": 0,
+  "kid": 9770875654,
+  "mid": "4716737532821447656303160",
+  "name": "内容935",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容936",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容937",
+      "name": "A"
+     },
+     {
+      "description": "内容938",
+      "name": "B"
+     },
+     {
+      "description": "内容939",
+      "name": "C"
+     },
+     {
+      "description": "内容940",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 13314787,
+    "startTime": 310,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容713",
+  "fin": 0,
+  "kid": 9075442961,
+  "mid": "55168761542257886458985807",
+  "name": "内容941",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容942",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 60196361,
+    "startTime": 344,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容672",
+  "fin": 0,
+  "kid": 5178655645,
+  "mid": "73574670319337727253346926",
+  "name": "内容943",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容944",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 42454276,
+    "startTime": 289,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容673",
+  "fin": 0,
+  "kid": 1130343769,
+  "mid": "64027611641586861677629169",
+  "name": "内容945",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容946",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容947",
+      "name": "A"
+     },
+     {
+      "description": "内容948",
+      "name": "B"
+     },
+     {
+      "description": "内容949",
+      "name": "C"
+     },
+     {
+      "description": "内容950",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 84931165,
+    "startTime": 286,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容670",
+  "fin": 0,
+  "kid": 4474029205,
+  "mid": "29141562958033113678972380",
+  "name": "内容951",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容952",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 77212751,
+    "startTime": 360,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容2180",
+  "fin": 0,
+  "kid": 6690668045,
+  "mid": "5984267841737252472608599",
+  "name": "内容953",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容954",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容955",
+      "name": "A"
+     },
+     {
+      "description": "内容956",
+      "name": "B"
+     },
+     {
+      "description": "内容957",
+      "name": "C"
+     },
+     {
+      "description": "内容958",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 95526528,
+    "startTime": 254,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容668",
+  "fin": 0,
+  "kid": 6608395678,
+  "mid": "7439217781023988282628377",
+  "name": "内容959",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容960",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容961",
+      "name": "A"
+     },
+     {
+      "description": "内容962",
+      "name": "B"
+     },
+     {
+      "description": "内容963",
+      "name": "C"
+     },
+     {
+      "description": "内容964",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 73204391,
+    "startTime": 805,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容669",
+  "fin": 0,
+  "kid": 9792806959,
+  "mid": "37114190099410775953699139",
+  "name": "内容965",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容966",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容967",
+      "name": "A"
+     },
+     {
+      "description": "内容968",
+      "name": "B"
+     },
+     {
+      "description": "内容969",
+      "name": "C"
+     },
+     {
+      "description": "内容970",
+      "name": "D"
+     }
+    ],
+    "questionType": "多选题",
+    "resourceId": 29010149,
+    "startTime": 432,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容667",
+  "fin": 0,
+  "kid": 8012333058,
+  "mid": "3343297889415349243407702",
+  "name": "内容971",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容972",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 11859372,
+    "startTime": 691,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容664",
+  "fin": 0,
+  "kid": 1413347454,
+  "mid": "3121679657595737262117528",
+  "name": "内容973",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容974",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 87439176,
+    "startTime": 511,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容665",
+  "fin": 0,
+  "kid": 8828911284,
+  "mid": "52854309321808013002525020",
+  "name": "内容975",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容976",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 30702647,
+    "startTime": 516,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容662",
+  "fin": 0,
+  "kid": 8416551504,
+  "mid": "67972564691543125604105825",
+  "name": "内容977",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容978",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容979",
+      "name": "A"
+     },
+     {
+      "description": "内容980",
+      "name": "B"
+     },
+     {
+      "description": "内容981",
+      "name": "C"
+     },
+     {
+      "description": "内容982",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 67781225,
+    "startTime": 455,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容663",
+  "fin": 0,
+  "kid": 2767158657,
+  "mid": "6722301726135493075461318",
+  "name": "内容983",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容984",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 26075535,
+    "startTime": 746,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容709",
+  "fin": 0,
+  "kid": 5082136140,
+  "mid": "5059537694341151428515810",
+  "name": "内容985",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容986",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 80551329,
+    "startTime": 369,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容707",
+  "fin": 0,
+  "kid": 6746571331,
+  "mid": "4635184858852253187746101",
+  "name": "内容987",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容988",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 75971901,
+    "startTime": 218,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容708",
+  "fin": 0,
+  "kid": 1161021117,
+  "mid": "1554148021972320647917645",
+  "name": "内容989",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容990",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 47654943,
+    "startTime": 160,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容704",
+  "fin": 0,
+  "kid": 5566458138,
+  "mid": "3575178040786532969634574",
+  "name": "内容991",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容992",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 89261371,
+    "startTime": 319,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容705",
+  "fin": 0,
+  "kid": 4846306744,
+  "mid": "89160353309191546244284528",
+  "name": "内容993",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容994",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 83096553,
+    "startTime": 407,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容702",
+  "fin": 0,
+  "kid": 3438550531,
+  "mid": "5473968312229534773189373",
+  "name": "内容995",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容996",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 79258168,
+    "startTime": 294,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容703",
+  "fin": 0,
+  "kid": 1260008097,
+  "mid": "72199711926993342226935253",
+  "name": "内容997",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容998",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容999",
+      "name": "A"
+     },
+     {
+      "description": "内容1000",
+      "name": "B"
+     },
+     {
+      "description": "内容1001",
+      "name": "C"
+     },
+     {
+      "description": "内容1002",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 48836287,
+    "startTime": 589,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容700",
+  "fin": 0,
+  "kid": 3158071610,
+  "mid": "2485241554919536864434386",
+  "name": "内容1003",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1004",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 20987275,
+    "startTime": 384,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容701",
+  "fin": 0,
+  "kid": 3864891242,
+  "mid": "9117590146866247425975217",
+  "name": "内容1005",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1006",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 13126107,
+    "startTime": 430,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容697",
+  "fin": 0,
+  "kid": 8060361527,
+  "mid": "1212813094163238587311248",
+  "name": "内容1007",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1008",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 20248542,
+    "startTime": 237,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容698",
+  "fin": 0,
+  "kid": 6797562306,
+  "mid": "34081300381312713554379814",
+  "name": "内容1009",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1010",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 45515161,
+    "startTime": 318,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容695",
+  "fin": 0,
+  "kid": 9206000258,
+  "mid": "2076665131319864135145759",
+  "name": "内容1011",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1012",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容1013",
+      "name": "A"
+     },
+     {
+      "description": "内容1014",
+      "name": "B"
+     },
+     {
+      "description": "内容1015",
+      "name": "C"
+     },
+     {
+      "description": "内容1016",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 82417348,
+    "startTime": 338,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容696",
+  "fin": 0,
+  "kid": 8803254621,
+  "mid": "61160489788291040286645172",
+  "name": "内容1017",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1018",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 68229172,
+    "startTime": 581,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容692",
+  "fin": 0,
+  "kid": 6592148093,
+  "mid": "7483484735854716140281211",
+  "name": "内容1019",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1020",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 14977806,
+    "startTime": 283,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容693",
+  "fin": 0,
+  "kid": 1040406852,
+  "mid": "31774943143381172042019",
+  "name": "内容1021",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1022",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 80584001,
+    "startTime": 1027,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容690",
+  "fin": 0,
+  "kid": 4768533001,
+  "mid": "385515161808762044767037",
+  "name": "内容1023",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1024",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 20940807,
+    "startTime": 520,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容691",
+  "fin": 0,
+  "kid": 8008075224,
+  "mid": "90680726382354346762433265",
+  "name": "内容1025",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1026",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 15697894,
+    "startTime": 314,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容688",
+  "fin": 0,
+  "kid": 4632193170,
+  "mid": "7206553869240768637806737",
+  "name": "内容1027",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1028",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容1029",
+      "name": "A"
+     },
+     {
+      "description": "内容1030",
+      "name": "B"
+     },
+     {
+      "description": "内容1031",
+      "name": "C"
+     },
+     {
+      "description": "内容1032",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 20530451,
+    "startTime": 760,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容689",
+  "fin": 0,
+  "kid": 2287657121,
+  "mid": "5979156206138321862953154",
+  "name": "内容1033",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1034",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 28579714,
+    "startTime": 351,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容686",
+  "fin": 0,
+  "kid": 1699864502,
+  "mid": "34706883150921614087613677",
+  "name": "内容1035",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1036",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 98338602,
+    "startTime": 411,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容683",
+  "fin": 0,
+  "kid": 2710896627,
+  "mid": "1021462107857503484347896",
+  "name": "内容1037",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1038",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 20414489,
+    "startTime": 259,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容2181",
+  "fin": 0,
+  "kid": 3154497722,
+  "mid": "830970120455582735704596",
+  "name": "内容1039",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1040",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容1041",
+      "name": "A"
+     },
+     {
+      "description": "内容1042",
+      "name": "B"
+     },
+     {
+      "description": "内容1043",
+      "name": "C"
+     },
+     {
+      "description": "内容1044",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 17517327,
+    "startTime": 199,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容681",
+  "fin": 0,
+  "kid": 9468882718,
+  "mid": "91447753359798089042226165",
+  "name": "内容1045",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1046",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "内容1047",
+      "name": "A"
+     },
+     {
+      "description": "内容1048",
+      "name": "B"
+     },
+     {
+      "description": "内容1049",
+      "name": "C"
+     },
+     {
+      "description": "内容1050",
+      "name": "D"
+     }
+    ],
+    "questionType": "单选题",
+    "resourceId": 33095229,
+    "startTime": 368,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容682",
+  "fin": 0,
+  "kid": 7247418162,
+  "mid": "776546352663309866205052",
+  "name": "内容1051",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1052",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 68012281,
+    "startTime": 514,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容679",
+  "fin": 0,
+  "kid": 4723582015,
+  "mid": "7399416636781724479778591",
+  "name": "内容1053",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1054",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 23236663,
+    "startTime": 525,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容680",
+  "fin": 0,
+  "kid": 8364771677,
+  "mid": "33006649557806257822513100",
+  "name": "内容1055",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1056",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 16729609,
+    "startTime": 433,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容2182",
+  "fin": 0,
+  "kid": 8753496087,
+  "mid": "1145566835068606068714027",
+  "name": "内容1057",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1058",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 11201788,
+    "startTime": 349,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容2183",
+  "fin": 0,
+  "kid": 3367334625,
+  "mid": "5064541857995160557847703",
+  "name": "内容1059",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1060",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 36486209,
+    "startTime": 407,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容674",
+  "fin": 0,
+  "kid": 9981248092,
+  "mid": "71177793648763937880042093",
+  "name": "内容1061",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1062",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 34610152,
+    "startTime": 457,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ },
+ {
+  "chapter": "内容675",
+  "fin": 0,
+  "kid": 4640855435,
+  "mid": "78113572710110598865268085",
+  "name": "内容1063",
+  "qcount": 1,
+  "questions": [
+   {
+    "answerContent": "",
+    "answered": false,
+    "description": "内容1064",
+    "endTime": 0,
+    "errorBack": 0,
+    "errorMustBack": -1,
+    "errorReportUrl": "https://mooc1.chaoxing.com/question/addquestionerror",
+    "interactiveQuestionCount": 1,
+    "memberinfo": "d16276a7c6b6eb4f62958adf41ba6a08836624bb0f314740",
+    "options": [
+     {
+      "description": "对",
+      "name": "A"
+     },
+     {
+      "description": "错",
+      "name": "B"
+     }
+    ],
+    "questionType": "判断题",
+    "resourceId": 54563692,
+    "startTime": 346,
+    "validationUrl": "/richvideo/qv",
+    "validationUrl2": "https://mooc1.chaoxing.com/question/quiz-validation"
+   }
+  ],
+  "rate": 0,
+  "status": "未完成",
+  "clazzId": "977918952"
+ }
+]

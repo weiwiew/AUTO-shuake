@@ -1,0 +1,21 @@
+{
+ "kid": "7135621065",
+ "workid": "3d1cfe0f71dd1e4fc80d121608f0e0bb",
+ "jobid": "work-3d1cfe0f71dd1e4fc80d121608f0e0bb",
+ "course": "课程A",
+ "section": "内容36",
+ "quiz": "内容2116",
+ "note": "内容2639",
+ "answers": {
+  "1": {
+   "answer": "内容2640",
+   "explain": "内容2641",
+   "confidence": "high"
+  },
+  "2": {
+   "answer": "内容2642",
+   "explain": "内容2643",
+   "confidence": "high"
+  }
+ }
+}

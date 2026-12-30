@@ -1,0 +1,23 @@
+{
+ "kid": "1208141844",
+ "workid": "f71fdef3f1caec7711abde727d8ae431",
+ "jobid": "work-f71fdef3f1caec7711abde727d8ae431",
+ "course": "课程H",
+ "section": "内容1940",
+ "quiz": "内容619",
+ "note": "多选题：漏选/多选都算错，建议按我给的组合勾。选项和「提交」都由你本人点。",
+ "answers": {
+  "1": {
+   "answer": "ABCD",
+   "text": "内容1953",
+   "explain": "内容1954",
+   "confidence": "medium"
+  },
+  "2": {
+   "answer": "CD",
+   "text": "内容1955",
+   "explain": "内容1956",
+   "confidence": "medium"
+  }
+ }
+}

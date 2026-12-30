@@ -1,0 +1,29 @@
+{
+ "kid": "7197964278",
+ "workid": "adfbb7fccdb7c7b17e9f1cc96295d1e7",
+ "jobid": "work-adfbb7fccdb7c7b17e9f1cc96295d1e7",
+ "course": "课程H",
+ "section": "内容2122",
+ "quiz": "内容622",
+ "note": "第 1 题单选，第 2、3 题判断（A=对，B=错）。选项和「提交」都由你本人点。",
+ "answers": {
+  "1": {
+   "answer": "C",
+   "text": "内容2131",
+   "explain": "内容2132",
+   "confidence": "medium"
+  },
+  "2": {
+   "answer": "A",
+   "text": "对",
+   "explain": "内容2133",
+   "confidence": "medium"
+  },
+  "3": {
+   "answer": "A",
+   "text": "对",
+   "explain": "内容2134",
+   "confidence": "medium"
+  }
+ }
+}

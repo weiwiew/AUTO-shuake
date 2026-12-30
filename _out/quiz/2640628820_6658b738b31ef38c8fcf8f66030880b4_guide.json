@@ -1,0 +1,29 @@
+{
+ "kid": "2640628820",
+ "workid": "6658b738b31ef38c8fcf8f66030880b4",
+ "jobid": "work-6658b738b31ef38c8fcf8f66030880b4",
+ "course": "课程H",
+ "section": "内容2010",
+ "quiz": "内容621",
+ "note": "第 1、2 题单选，第 3 题判断（A=对，B=错）。选项和「提交」都由你本人点。",
+ "answers": {
+  "1": {
+   "answer": "A",
+   "text": "内容2013",
+   "explain": "内容2023",
+   "confidence": "medium"
+  },
+  "2": {
+   "answer": "D",
+   "text": "内容2024",
+   "explain": "内容2025",
+   "confidence": "high"
+  },
+  "3": {
+   "answer": "B",
+   "text": "错",
+   "explain": "内容2026",
+   "confidence": "high"
+  }
+ }
+}

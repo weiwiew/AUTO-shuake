@@ -1,0 +1,23 @@
+{
+ "kid": "1666392183",
+ "workid": "f6b881976d7e304ae273f64a4e633608",
+ "jobid": "work-f6b881976d7e304ae273f64a4e633608",
+ "course": "课程H",
+ "section": "内容1965",
+ "quiz": "内容615",
+ "note": "客观题：选项字母和我给的答案一一对应（没有乱序）。选项和「提交」都由你本人点 —— 工具不会替你交卷。",
+ "answers": {
+  "1": {
+   "answer": "ACD",
+   "text": "内容1974",
+   "explain": "内容1975",
+   "confidence": "high"
+  },
+  "2": {
+   "answer": "A",
+   "text": "对",
+   "explain": "内容1976",
+   "confidence": "high"
+  }
+ }
+}

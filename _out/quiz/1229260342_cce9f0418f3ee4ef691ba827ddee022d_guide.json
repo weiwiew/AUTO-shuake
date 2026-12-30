@@ -1,0 +1,29 @@
+{
+ "kid": "1229260342",
+ "workid": "cce9f0418f3ee4ef691ba827ddee022d",
+ "jobid": "work-cce9f0418f3ee4ef691ba827ddee022d",
+ "course": "课程H",
+ "section": "内容1957",
+ "quiz": "内容618",
+ "note": "判断题：A=对，B=错。选项和「提交」都由你本人点 —— 工具不会替你交卷。",
+ "answers": {
+  "1": {
+   "answer": "B",
+   "text": "错",
+   "explain": "内容1962",
+   "confidence": "high"
+  },
+  "2": {
+   "answer": "A",
+   "text": "对",
+   "explain": "内容1963",
+   "confidence": "high"
+  },
+  "3": {
+   "answer": "A",
+   "text": "对",
+   "explain": "内容1964",
+   "confidence": "high"
+  }
+ }
+}

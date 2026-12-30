@@ -1,0 +1,23 @@
+{
+ "kid": "5880227302",
+ "workid": "7e1d9265319f095bf0c5f1697f8fdf1a",
+ "jobid": "work-7e1d9265319f095bf0c5f1697f8fdf1a",
+ "course": "课程H",
+ "section": "内容2085",
+ "quiz": "内容625",
+ "note": "第 1 题多选、第 2 题判断。第 1 题的 C 我有把握但不绝对，若判错告诉我，我按答卷复核修正。",
+ "answers": {
+  "1": {
+   "answer": "ABC",
+   "text": "内容2092",
+   "explain": "内容2093",
+   "confidence": "low"
+  },
+  "2": {
+   "answer": "B",
+   "text": "错",
+   "explain": "内容2094",
+   "confidence": "medium"
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "kid": "2375014623",
+ "course": "课程H",
+ "section": "内容2002",
+ "unit": "内容638",
+ "entry": {
+  "kid": "2375014623",
+  "card": 1,
+  "jobid": "work-0315d6412e932149fcddc840f57420d1",
+  "workid": "0315d6412e932149fcddc840f57420d1",
+  "worktype": "workA",
+  "title": "内容632",
+  "enc": "65e88db9d0289504e382edbbc7a5b9d1",
+  "done": false,
+  "answer_url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=883227242&workAnswerId=52135573&workId=35986500&api=1&knowledgeid=2375014623&classId=591017525&oldWorkId=0315d6412e932149fcddc840f57420d1&jobid=work-0315d6412e932149fcddc840f57420d1&type=&isphone=false&submit=false&enc=65e88db9d0289504e382edbbc7a5b9d1&cpi=819791009&mooc2=1&skipHeader=true&originJobId=work-0315d6412e932149fcddc840f57420d1&fromType=&wMicroNodeId=0",
+  "ktoken": "4216b582ba51ca2b06b04f118a8ba08e"
+ },
+ "url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=883227242&workAnswerId=52135573&workId=35986500&api=1&knowledgeid=2375014623&classId=591017525&oldWorkId=0315d6412e932149fcddc840f57420d1&jobid=work-0315d6412e932149fcddc840f57420d1&type=&isphone=false&submit=false&enc=65e88db9d0289504e382edbbc7a5b9d1&cpi=819791009&mooc2=1&skipHeader=true&originJobId=work-0315d6412e932149fcddc840f57420d1&fromType=&wMicroNodeId=0",
+ "title": "内容1941",
+ "heads": [
+  "内容1978"
+ ],
+ "count": 1,
+ "shots": [
+  "./_out\\shots\\quiz_2375014623_0315d6412e932149fcddc840f57420d1.png",
+  "./_out\\shots\\quiz_2375014623_0315d6412e932149fcddc840f57420d1_q1.png"
+ ],
+ "questions": [
+  {
+   "n": "1",
+   "type": "【单选题】",
+   "stem": "内容2003",
+   "stemRaw": "内容2003",
+   "options": [
+    {
+     "letter": "A",
+     "text": "内容2004",
+     "textRaw": "内容2004"
+    },
+    {
+     "letter": "B",
+     "text": "内容2005",
+     "textRaw": "内容2005"
+    },
+    {
+     "letter": "C",
+     "text": "内容2006",
+     "textRaw": "内容2006"
+    },
+    {
+     "letter": "D",
+     "text": "内容2007",
+     "textRaw": "内容2007"
+    }
+   ],
+   "inputs": [],
+   "qid": "855451448"
+  }
+ ],
+ "hints": [],
+ "fontMapSize": 0
+}

@@ -1,0 +1,138 @@
+{
+ "clips": [
+  {
+   "card": 0,
+   "doublespeed": 1,
+   "duration": 55,
+   "isPassed": true,
+   "jobid": "7613216838947336",
+   "kid": "9980622260",
+   "name": "内容2309",
+   "objectId": "f416c386921fd53f8b96b08d6f63595d",
+   "sec": "1.1",
+   "secName": "内容593"
+  },
+  {
+   "card": 0,
+   "doublespeed": 1,
+   "duration": 32,
+   "isPassed": true,
+   "jobid": "2388845136161954",
+   "kid": "9980622260",
+   "name": "内容2628",
+   "objectId": "6296df848ad17aaf28abfc5e680a0c5e",
+   "sec": "1.1",
+   "secName": "内容593"
+  },
+  {
+   "card": 1,
+   "doublespeed": 1,
+   "duration": 538,
+   "isPassed": true,
+   "jobid": "7576121449723587",
+   "kid": "1160798666",
+   "name": "内容2629",
+   "objectId": "9345c5559723646ddd0023adb617bff9",
+   "sec": "1.2",
+   "secName": "内容594"
+  },
+  {
+   "card": 1,
+   "doublespeed": 1,
+   "duration": 116,
+   "isPassed": true,
+   "jobid": "2035425989037764",
+   "kid": "9509451277",
+   "name": "内容2312",
+   "objectId": "2ce7d8ac50c0fad71a8c23004f99f70f",
+   "sec": "2.1",
+   "secName": "内容579"
+  },
+  {
+   "card": 1,
+   "doublespeed": 1,
+   "duration": 88,
+   "isPassed": true,
+   "jobid": "9537586315086807",
+   "kid": "9509451277",
+   "name": "内容2630",
+   "objectId": "1b40eb1e4ccd067590e39ae4937fdaa6",
+   "sec": "2.1",
+   "secName": "内容579"
+  },
+  {
+   "card": 1,
+   "doublespeed": 1,
+   "duration": 41,
+   "isPassed": true,
+   "jobid": "518083427309950",
+   "kid": "9509451277",
+   "name": "内容2314",
+   "objectId": "534bc7a87cdc14d3cd01473422c42a36",
+   "sec": "2.1",
+   "secName": "内容579"
+  },
+  {
+   "card": 1,
+   "doublespeed": 1,
+   "duration": 513,
+   "isPassed": true,
+   "jobid": "4715590899247557",
+   "kid": "1182061102",
+   "name": "内容2317",
+   "objectId": "a29d98d6e54e102c99afdb1db654a09c",
+   "sec": "3.1",
+   "secName": "内容580"
+  },
+  {
+   "card": 1,
+   "doublespeed": 1,
+   "duration": 671,
+   "isPassed": true,
+   "jobid": "2408542204395503",
+   "kid": "5599742427",
+   "name": "内容2631",
+   "objectId": "cfaffb22a7a301d62933f7f8d1df3696",
+   "sec": "4.1",
+   "secName": "内容581"
+  },
+  {
+   "card": 1,
+   "doublespeed": 1,
+   "duration": 50,
+   "isPassed": true,
+   "jobid": "4440411174702437",
+   "kid": "5599742427",
+   "name": "内容2320",
+   "objectId": "70faab821ba7a44e84e5ca41d3d8cba2",
+   "sec": "4.1",
+   "secName": "内容581"
+  },
+  {
+   "card": 1,
+   "doublespeed": 1,
+   "duration": 169,
+   "isPassed": true,
+   "jobid": "4982325047050250",
+   "kid": "7285178406",
+   "name": "内容2632",
+   "objectId": "611e045cdfdbe740e78f167f80baa70b",
+   "sec": "5.1",
+   "secName": "内容599"
+  },
+  {
+   "card": 0,
+   "doublespeed": 1,
+   "duration": 881,
+   "isPassed": true,
+   "jobid": "9927616476543872",
+   "kid": "7515386978",
+   "name": "内容2323",
+   "objectId": "76ebcfbeb939e3ba38ea6d7433e6426c",
+   "sec": "11.1",
+   "secName": "内容592"
+  }
+ ],
+ "errors": 0,
+ "total": 3154
+}

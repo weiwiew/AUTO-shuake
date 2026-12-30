@@ -1,0 +1,23 @@
+{
+ "kid": "4331057468",
+ "workid": "263023d2b90a8652c74cd26ee27ba30a",
+ "jobid": "work-263023d2b90a8652c74cd26ee27ba30a",
+ "course": "课程H",
+ "section": "内容2044",
+ "quiz": "内容629",
+ "note": "第 1 题多选、第 2 题判断（A=对，B=错）。选项和「提交」都由你本人点。",
+ "answers": {
+  "1": {
+   "answer": "ABD",
+   "text": "内容2051",
+   "explain": "内容2052",
+   "confidence": "high"
+  },
+  "2": {
+   "answer": "B",
+   "text": "错",
+   "explain": "内容2053",
+   "confidence": "high"
+  }
+ }
+}

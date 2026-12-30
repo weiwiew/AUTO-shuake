@@ -1,0 +1,26 @@
+{
+ "kid": "2708917834",
+ "workid": "b49fe5699cd8c4ea5dae9dfb6362e9c3",
+ "jobid": "work-b49fe5699cd8c4ea5dae9dfb6362e9c3",
+ "course": "课程A",
+ "section": "内容33",
+ "quiz": "内容2027",
+ "note": "参考答案可直接复制（每题右侧有「复制」按钮）；勾选和「提交」都由你本人操作 —— 工具不会替你交卷。",
+ "answers": {
+  "1": {
+   "answer": "内容2035",
+   "explain": "内容2036",
+   "confidence": "high"
+  },
+  "2": {
+   "answer": "内容2037",
+   "explain": "内容2038",
+   "confidence": "high"
+  },
+  "3": {
+   "answer": "内容2039",
+   "explain": "内容2040",
+   "confidence": "high"
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "generatedAt": "2026-12-21 18:11:25",
+ "total": 5,
+ "totalSeconds": 1700,
+ "items": [
+  {
+   "key": "186845960:9448796302:9089498083677748",
+   "clazzId": "186845960",
+   "courseId": "300575395",
+   "cpi": "781720129",
+   "course": "课程A",
+   "section": "内容15",
+   "name": "内容23",
+   "jobid": "9089498083677748",
+   "duration": 203,
+   "url": "https://mooc1.chaoxing.com/mooc-ans/knowledge/cards?clazzid=186845960&courseid=300575395&knowledgeid=9448796302&num=0&ut=s&cpi=781720129&v=2025&mooc2=1",
+   "label": "内容2357"
+  },
+  {
+   "key": "186845960:1744463200:5309230664393367",
+   "clazzId": "186845960",
+   "courseId": "300575395",
+   "cpi": "781720129",
+   "course": "课程A",
+   "section": "内容60",
+   "name": "内容59",
+   "jobid": "5309230664393367",
+   "duration": 208,
+   "url": "https://mooc1.chaoxing.com/mooc-ans/knowledge/cards?clazzid=186845960&courseid=300575395&knowledgeid=1744463200&num=0&ut=s&cpi=781720129&v=2025&mooc2=1",
+   "label": "内容2358"
+  },
+  {
+   "key": "186845960:1957856941:4793487044114666",
+   "clazzId": "186845960",
+   "courseId": "300575395",
+   "cpi": "781720129",
+   "course": "课程A",
+   "section": "内容124",
+   "name": "内容123",
+   "jobid": "4793487044114666",
+   "duration": 239,
+   "url": "https://mooc1.chaoxing.com/mooc-ans/knowledge/cards?clazzid=186845960&courseid=300575395&knowledgeid=1957856941&num=0&ut=s&cpi=781720129&v=2025&mooc2=1",
+   "label": "内容2359"
+  },
+  {
+   "key": "186845960:5810383908:243509757912644",
+   "clazzId": "186845960",
+   "courseId": "300575395",
+   "cpi": "781720129",
+   "course": "课程A",
+   "section": "内容144",
+   "name": "内容146",
+   "jobid": "243509757912644",
+   "duration": 441,
+   "url": "https://mooc1.chaoxing.com/mooc-ans/knowledge/cards?clazzid=186845960&courseid=300575395&knowledgeid=5810383908&num=0&ut=s&cpi=781720129&v=2025&mooc2=1",
+   "label": "内容2360"
+  },
+  {
+   "key": "186845960:5810383908:9879765358094127",
+   "clazzId": "186845960",
+   "courseId": "300575395",
+   "cpi": "781720129",
+   "course": "课程A",
+   "section": "内容144",
+   "name": "内容150",
+   "jobid": "9879765358094127",
+   "duration": 609,
+   "url": "https://mooc1.chaoxing.com/mooc-ans/knowledge/cards?clazzid=186845960&courseid=300575395&knowledgeid=5810383908&num=0&ut=s&cpi=781720129&v=2025&mooc2=1",
+   "label": "内容2361"
+  }
+ ]
+}

@@ -1,0 +1,2718 @@
+[
+ {
+  "vi": 0,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 2901643291,
+  "mid": "37863528464385231322178602",
+  "name": "内容770",
+  "resourceId": 90298800,
+  "type": "判断题",
+  "startTime": 900,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容771",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 1,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 4581178178,
+  "mid": "9469345532979693481685444",
+  "name": "内容772",
+  "resourceId": 29603444,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容773",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容774"
+   },
+   {
+    "name": "B",
+    "description": "内容775"
+   },
+   {
+    "name": "C",
+    "description": "内容776"
+   },
+   {
+    "name": "D",
+    "description": "内容777"
+   }
+  ]
+ },
+ {
+  "vi": 2,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 3816086351,
+  "mid": "50661556696792518322793967",
+  "name": "内容778",
+  "resourceId": 95413450,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容779",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容780"
+   },
+   {
+    "name": "B",
+    "description": "内容781"
+   },
+   {
+    "name": "C",
+    "description": "内容782"
+   },
+   {
+    "name": "D",
+    "description": "内容783"
+   }
+  ]
+ },
+ {
+  "vi": 2,
+  "qi": 1,
+  "clazzId": "591017525",
+  "kid": 3816086351,
+  "mid": "50661556696792518322793967",
+  "name": "内容778",
+  "resourceId": 36745507,
+  "type": "判断题",
+  "startTime": 1800,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容784",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 3,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 4580094583,
+  "mid": "8425686776644646036533722",
+  "name": "内容785",
+  "resourceId": 39163210,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容786",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容787"
+   },
+   {
+    "name": "B",
+    "description": "内容788"
+   },
+   {
+    "name": "C",
+    "description": "内容789"
+   },
+   {
+    "name": "D",
+    "description": "内容790"
+   }
+  ]
+ },
+ {
+  "vi": 4,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 8380841928,
+  "mid": "14694693095332986730812314",
+  "name": "内容791",
+  "resourceId": 36028326,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "C"
+  ],
+  "src": "manual",
+  "q": "内容792",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容793"
+   },
+   {
+    "name": "B",
+    "description": "内容794"
+   },
+   {
+    "name": "C",
+    "description": "内容795"
+   },
+   {
+    "name": "D",
+    "description": "内容796"
+   }
+  ]
+ },
+ {
+  "vi": 4,
+  "qi": 1,
+  "clazzId": "591017525",
+  "kid": 8380841928,
+  "mid": "14694693095332986730812314",
+  "name": "内容791",
+  "resourceId": 78030706,
+  "type": "判断题",
+  "startTime": 1800,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容797",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 5,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 6559835973,
+  "mid": "6877617828063610259796561",
+  "name": "内容798",
+  "resourceId": 13219018,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容799",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容800"
+   },
+   {
+    "name": "B",
+    "description": "内容801"
+   },
+   {
+    "name": "C",
+    "description": "内容802"
+   },
+   {
+    "name": "D",
+    "description": "内容803"
+   }
+  ]
+ },
+ {
+  "vi": 6,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 5522439327,
+  "mid": "1394991813701016853482757",
+  "name": "内容804",
+  "resourceId": 80207426,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "C"
+  ],
+  "src": "manual",
+  "q": "内容805",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容806"
+   },
+   {
+    "name": "B",
+    "description": "内容807"
+   },
+   {
+    "name": "C",
+    "description": "内容808"
+   },
+   {
+    "name": "D",
+    "description": "内容809"
+   }
+  ]
+ },
+ {
+  "vi": 7,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 4160472561,
+  "mid": "82734426204826405624669609",
+  "name": "内容810",
+  "resourceId": 32039357,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容811",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容812"
+   },
+   {
+    "name": "B",
+    "description": "内容813"
+   },
+   {
+    "name": "C",
+    "description": "内容814"
+   },
+   {
+    "name": "D",
+    "description": "内容815"
+   }
+  ]
+ },
+ {
+  "vi": 8,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 5680120352,
+  "mid": "8436201261386061240503293",
+  "name": "内容816",
+  "resourceId": 53141992,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容817",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容818"
+   },
+   {
+    "name": "B",
+    "description": "内容819"
+   },
+   {
+    "name": "C",
+    "description": "内容820"
+   },
+   {
+    "name": "D",
+    "description": "内容821"
+   }
+  ]
+ },
+ {
+  "vi": 9,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 4502657701,
+  "mid": "63142631939380158137850311",
+  "name": "内容822",
+  "resourceId": 16734327,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容823",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容824"
+   },
+   {
+    "name": "B",
+    "description": "内容825"
+   },
+   {
+    "name": "C",
+    "description": "内容826"
+   },
+   {
+    "name": "D",
+    "description": "内容827"
+   }
+  ]
+ },
+ {
+  "vi": 10,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 1666392183,
+  "mid": "7547812928899841977675419",
+  "name": "内容828",
+  "resourceId": 43464072,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容829",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容830"
+   },
+   {
+    "name": "B",
+    "description": "内容831"
+   },
+   {
+    "name": "C",
+    "description": "内容832"
+   },
+   {
+    "name": "D",
+    "description": "内容833"
+   }
+  ]
+ },
+ {
+  "vi": 10,
+  "qi": 1,
+  "clazzId": "591017525",
+  "kid": 1666392183,
+  "mid": "7547812928899841977675419",
+  "name": "内容828",
+  "resourceId": 90367167,
+  "type": "判断题",
+  "startTime": 1800,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容834",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 11,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 6682066520,
+  "mid": "9746189285341731216734784",
+  "name": "内容835",
+  "resourceId": 22393293,
+  "type": "单选题",
+  "startTime": 900,
+  "letters": [
+   "C"
+  ],
+  "src": "manual",
+  "q": "内容836",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容837"
+   },
+   {
+    "name": "B",
+    "description": "内容838"
+   },
+   {
+    "name": "C",
+    "description": "内容839"
+   },
+   {
+    "name": "D",
+    "description": "内容840"
+   }
+  ]
+ },
+ {
+  "vi": 11,
+  "qi": 1,
+  "clazzId": "591017525",
+  "kid": 6682066520,
+  "mid": "9746189285341731216734784",
+  "name": "内容835",
+  "resourceId": 11186334,
+  "type": "多选题",
+  "startTime": 1800,
+  "letters": [
+   "A",
+   "B",
+   "C"
+  ],
+  "src": "manual",
+  "q": "内容841",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容842"
+   },
+   {
+    "name": "B",
+    "description": "内容843"
+   },
+   {
+    "name": "C",
+    "description": "内容844"
+   },
+   {
+    "name": "D",
+    "description": "内容845"
+   }
+  ]
+ },
+ {
+  "vi": 11,
+  "qi": 2,
+  "clazzId": "591017525",
+  "kid": 6682066520,
+  "mid": "9746189285341731216734784",
+  "name": "内容835",
+  "resourceId": 33888684,
+  "type": "判断题",
+  "startTime": 2700,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容846",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 12,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 7197964278,
+  "mid": "1736016273477327472322567",
+  "name": "内容847",
+  "resourceId": 66713032,
+  "type": "判断题",
+  "startTime": 261,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容848",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 13,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 8183554695,
+  "mid": "86473502830406415774896362",
+  "name": "内容849",
+  "resourceId": 63518020,
+  "type": "判断题",
+  "startTime": 243,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容850",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 14,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 2299230550,
+  "mid": "2690738878413782360348739",
+  "name": "内容851",
+  "resourceId": 59104489,
+  "type": "判断题",
+  "startTime": 377,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容852",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 15,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 2640628820,
+  "mid": "34987381480685640137703006",
+  "name": "内容853",
+  "resourceId": 24774542,
+  "type": "判断题",
+  "startTime": 228,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容854",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 16,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 1208141844,
+  "mid": "4844985875751067054915864",
+  "name": "内容855",
+  "resourceId": 89808148,
+  "type": "判断题",
+  "startTime": 588,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容856",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 17,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 9883299611,
+  "mid": "430520224334838989249205",
+  "name": "内容857",
+  "resourceId": 36509912,
+  "type": "判断题",
+  "startTime": 109,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容858",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 18,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 3957626950,
+  "mid": "6296514302348599187520042",
+  "name": "内容859",
+  "resourceId": 64376793,
+  "type": "判断题",
+  "startTime": 262,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容860",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 19,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 2375014623,
+  "mid": "103374108378409157440081",
+  "name": "内容861",
+  "resourceId": 22659213,
+  "type": "判断题",
+  "startTime": 272,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容862",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 20,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 4694242342,
+  "mid": "90065852969714251521827275",
+  "name": "内容863",
+  "resourceId": 58991121,
+  "type": "判断题",
+  "startTime": 344,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容864",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 21,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 3832407618,
+  "mid": "3523690160268352926142580",
+  "name": "内容865",
+  "resourceId": 20741520,
+  "type": "判断题",
+  "startTime": 350,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容866",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 22,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 1229260342,
+  "mid": "97768819982650450877845355",
+  "name": "内容867",
+  "resourceId": 15316407,
+  "type": "判断题",
+  "startTime": 342,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容868",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 23,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 2798773152,
+  "mid": "3519904407632376823383368",
+  "name": "内容869",
+  "resourceId": 86385198,
+  "type": "判断题",
+  "startTime": 222,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容870",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 24,
+  "qi": 0,
+  "clazzId": "591017525",
+  "kid": 7717684818,
+  "mid": "1968732218783686101862405",
+  "name": "内容871",
+  "resourceId": 12430268,
+  "type": "判断题",
+  "startTime": 76,
+  "letters": [
+   "A"
+  ],
+  "src": "manual",
+  "q": "内容872",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 25,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8061566265,
+  "mid": "49092364109756629056543578",
+  "name": "内容873",
+  "resourceId": 83340844,
+  "type": "单选题",
+  "startTime": 660,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容874",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容875"
+   },
+   {
+    "name": "B",
+    "description": "内容876"
+   },
+   {
+    "name": "C",
+    "description": "内容877"
+   },
+   {
+    "name": "D",
+    "description": "内容878"
+   }
+  ]
+ },
+ {
+  "vi": 26,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8458446855,
+  "mid": "6130585569704325646804546",
+  "name": "内容879",
+  "resourceId": 84131218,
+  "type": "判断题",
+  "startTime": 849,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容880",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 27,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 2078897207,
+  "mid": "6186878120894615254694484",
+  "name": "内容881",
+  "resourceId": 15649065,
+  "type": "判断题",
+  "startTime": 745,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容882",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 28,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 5532659250,
+  "mid": "9371654403423181270366622",
+  "name": "内容883",
+  "resourceId": 97461743,
+  "type": "判断题",
+  "startTime": 512,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容884",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 29,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 2619233759,
+  "mid": "15159353761427019722473741",
+  "name": "内容885",
+  "resourceId": 81559807,
+  "type": "判断题",
+  "startTime": 865,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容886",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 30,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 7422096289,
+  "mid": "2362889769776454878429853",
+  "name": "内容887",
+  "resourceId": 23946519,
+  "type": "判断题",
+  "startTime": 222,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容888",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 31,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 3056436307,
+  "mid": "94649291864242350306796534",
+  "name": "内容889",
+  "resourceId": 16355179,
+  "type": "判断题",
+  "startTime": 880,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容890",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 32,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8332506438,
+  "mid": "16357937274646916173399093",
+  "name": "内容891",
+  "resourceId": 48844348,
+  "type": "判断题",
+  "startTime": 266,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容892",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 33,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 7565269649,
+  "mid": "3528356261530473531067180",
+  "name": "内容893",
+  "resourceId": 82556410,
+  "type": "判断题",
+  "startTime": 373,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容894",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 34,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 2233256739,
+  "mid": "9010451027298440457911497",
+  "name": "内容895",
+  "resourceId": 39257973,
+  "type": "判断题",
+  "startTime": 464,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容896",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 35,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 1140568947,
+  "mid": "97433733755823838242534016",
+  "name": "内容897",
+  "resourceId": 96163368,
+  "type": "判断题",
+  "startTime": 220,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容898",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 36,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 9474138320,
+  "mid": "8420053161084614369393019",
+  "name": "内容899",
+  "resourceId": 80087001,
+  "type": "判断题",
+  "startTime": 345,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容900",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 37,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 3072157026,
+  "mid": "2535354449840230395623962",
+  "name": "内容901",
+  "resourceId": 19657469,
+  "type": "判断题",
+  "startTime": 184,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容902",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 38,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 7460813483,
+  "mid": "4509297150257164582648961",
+  "name": "内容903",
+  "resourceId": 70947641,
+  "type": "判断题",
+  "startTime": 341,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容904",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 39,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 9394039544,
+  "mid": "3400773738112694815972681",
+  "name": "内容905",
+  "resourceId": 31550190,
+  "type": "判断题",
+  "startTime": 528,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容906",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 40,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 2828483101,
+  "mid": "589043941574217405263457",
+  "name": "内容907",
+  "resourceId": 91601387,
+  "type": "判断题",
+  "startTime": 217,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容908",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 41,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 4420696308,
+  "mid": "82986155460426233944096401",
+  "name": "内容909",
+  "resourceId": 83975289,
+  "type": "单选题",
+  "startTime": 632,
+  "letters": [
+   "C"
+  ],
+  "src": "bank",
+  "q": "内容910",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容911"
+   },
+   {
+    "name": "B",
+    "description": "内容912"
+   },
+   {
+    "name": "C",
+    "description": "内容913"
+   },
+   {
+    "name": "D",
+    "description": "内容914"
+   }
+  ]
+ },
+ {
+  "vi": 42,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 7368536363,
+  "mid": "1505960815906420544419587",
+  "name": "内容915",
+  "resourceId": 79995835,
+  "type": "判断题",
+  "startTime": 283,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容916",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 43,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 7195235923,
+  "mid": "7686172541842126941177837",
+  "name": "内容917",
+  "resourceId": 79024708,
+  "type": "判断题",
+  "startTime": 384,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容918",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 44,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 9118026906,
+  "mid": "46041457133327904431491239",
+  "name": "内容919",
+  "resourceId": 35555697,
+  "type": "单选题",
+  "startTime": 255,
+  "letters": [
+   "D"
+  ],
+  "src": "bank",
+  "q": "内容920",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容921"
+   },
+   {
+    "name": "B",
+    "description": "内容922"
+   },
+   {
+    "name": "C",
+    "description": "内容923"
+   },
+   {
+    "name": "D",
+    "description": "内容924"
+   }
+  ]
+ },
+ {
+  "vi": 45,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 9395003215,
+  "mid": "5264488728648675984192110",
+  "name": "内容925",
+  "resourceId": 74122241,
+  "type": "单选题",
+  "startTime": 600,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容926",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容927"
+   },
+   {
+    "name": "B",
+    "description": "内容928"
+   },
+   {
+    "name": "C",
+    "description": "内容929"
+   },
+   {
+    "name": "D",
+    "description": "内容930"
+   }
+  ]
+ },
+ {
+  "vi": 46,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 1039819822,
+  "mid": "14827433677804685333874664",
+  "name": "内容931",
+  "resourceId": 93777820,
+  "type": "判断题",
+  "startTime": 345,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容932",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 47,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 2815955394,
+  "mid": "21614225941209117430605565",
+  "name": "内容933",
+  "resourceId": 37535593,
+  "type": "判断题",
+  "startTime": 444,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容934",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 48,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 9770875654,
+  "mid": "4716737532821447656303160",
+  "name": "内容935",
+  "resourceId": 13314787,
+  "type": "单选题",
+  "startTime": 310,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容936",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容937"
+   },
+   {
+    "name": "B",
+    "description": "内容938"
+   },
+   {
+    "name": "C",
+    "description": "内容939"
+   },
+   {
+    "name": "D",
+    "description": "内容940"
+   }
+  ]
+ },
+ {
+  "vi": 49,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 9075442961,
+  "mid": "55168761542257886458985807",
+  "name": "内容941",
+  "resourceId": 60196361,
+  "type": "判断题",
+  "startTime": 344,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容942",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 50,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 5178655645,
+  "mid": "73574670319337727253346926",
+  "name": "内容943",
+  "resourceId": 42454276,
+  "type": "判断题",
+  "startTime": 289,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容944",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 51,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 1130343769,
+  "mid": "64027611641586861677629169",
+  "name": "内容945",
+  "resourceId": 84931165,
+  "type": "单选题",
+  "startTime": 286,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容946",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容947"
+   },
+   {
+    "name": "B",
+    "description": "内容948"
+   },
+   {
+    "name": "C",
+    "description": "内容949"
+   },
+   {
+    "name": "D",
+    "description": "内容950"
+   }
+  ]
+ },
+ {
+  "vi": 52,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 4474029205,
+  "mid": "29141562958033113678972380",
+  "name": "内容951",
+  "resourceId": 77212751,
+  "type": "判断题",
+  "startTime": 360,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容952",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 53,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 6690668045,
+  "mid": "5984267841737252472608599",
+  "name": "内容953",
+  "resourceId": 95526528,
+  "type": "单选题",
+  "startTime": 254,
+  "letters": [
+   "C"
+  ],
+  "src": "bank",
+  "q": "内容954",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容955"
+   },
+   {
+    "name": "B",
+    "description": "内容956"
+   },
+   {
+    "name": "C",
+    "description": "内容957"
+   },
+   {
+    "name": "D",
+    "description": "内容958"
+   }
+  ]
+ },
+ {
+  "vi": 54,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 6608395678,
+  "mid": "7439217781023988282628377",
+  "name": "内容959",
+  "resourceId": 73204391,
+  "type": "单选题",
+  "startTime": 805,
+  "letters": [
+   "C"
+  ],
+  "src": "bank",
+  "q": "内容960",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容961"
+   },
+   {
+    "name": "B",
+    "description": "内容962"
+   },
+   {
+    "name": "C",
+    "description": "内容963"
+   },
+   {
+    "name": "D",
+    "description": "内容964"
+   }
+  ]
+ },
+ {
+  "vi": 55,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 9792806959,
+  "mid": "37114190099410775953699139",
+  "name": "内容965",
+  "resourceId": 29010149,
+  "type": "多选题",
+  "startTime": 432,
+  "letters": [
+   "A",
+   "B",
+   "C"
+  ],
+  "src": "bank",
+  "q": "内容966",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容967"
+   },
+   {
+    "name": "B",
+    "description": "内容968"
+   },
+   {
+    "name": "C",
+    "description": "内容969"
+   },
+   {
+    "name": "D",
+    "description": "内容970"
+   }
+  ]
+ },
+ {
+  "vi": 56,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8012333058,
+  "mid": "3343297889415349243407702",
+  "name": "内容971",
+  "resourceId": 11859372,
+  "type": "判断题",
+  "startTime": 691,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容972",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 57,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 1413347454,
+  "mid": "3121679657595737262117528",
+  "name": "内容973",
+  "resourceId": 87439176,
+  "type": "判断题",
+  "startTime": 511,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容974",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 58,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8828911284,
+  "mid": "52854309321808013002525020",
+  "name": "内容975",
+  "resourceId": 30702647,
+  "type": "判断题",
+  "startTime": 516,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容976",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 59,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8416551504,
+  "mid": "67972564691543125604105825",
+  "name": "内容977",
+  "resourceId": 67781225,
+  "type": "单选题",
+  "startTime": 455,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容978",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容979"
+   },
+   {
+    "name": "B",
+    "description": "内容980"
+   },
+   {
+    "name": "C",
+    "description": "内容981"
+   },
+   {
+    "name": "D",
+    "description": "内容982"
+   }
+  ]
+ },
+ {
+  "vi": 60,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 2767158657,
+  "mid": "6722301726135493075461318",
+  "name": "内容983",
+  "resourceId": 26075535,
+  "type": "判断题",
+  "startTime": 746,
+  "letters": [
+   "B"
+  ],
+  "src": "manual",
+  "q": "内容984",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 61,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 5082136140,
+  "mid": "5059537694341151428515810",
+  "name": "内容985",
+  "resourceId": 80551329,
+  "type": "判断题",
+  "startTime": 369,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容986",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 62,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 6746571331,
+  "mid": "4635184858852253187746101",
+  "name": "内容987",
+  "resourceId": 75971901,
+  "type": "判断题",
+  "startTime": 218,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容988",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 63,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 1161021117,
+  "mid": "1554148021972320647917645",
+  "name": "内容989",
+  "resourceId": 47654943,
+  "type": "判断题",
+  "startTime": 160,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容990",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 64,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 5566458138,
+  "mid": "3575178040786532969634574",
+  "name": "内容991",
+  "resourceId": 89261371,
+  "type": "判断题",
+  "startTime": 319,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容992",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 65,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 4846306744,
+  "mid": "89160353309191546244284528",
+  "name": "内容993",
+  "resourceId": 83096553,
+  "type": "判断题",
+  "startTime": 407,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容994",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 66,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 3438550531,
+  "mid": "5473968312229534773189373",
+  "name": "内容995",
+  "resourceId": 79258168,
+  "type": "判断题",
+  "startTime": 294,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容996",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 67,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 1260008097,
+  "mid": "72199711926993342226935253",
+  "name": "内容997",
+  "resourceId": 48836287,
+  "type": "单选题",
+  "startTime": 589,
+  "letters": [
+   "C"
+  ],
+  "src": "bank",
+  "q": "内容998",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容999"
+   },
+   {
+    "name": "B",
+    "description": "内容1000"
+   },
+   {
+    "name": "C",
+    "description": "内容1001"
+   },
+   {
+    "name": "D",
+    "description": "内容1002"
+   }
+  ]
+ },
+ {
+  "vi": 68,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 3158071610,
+  "mid": "2485241554919536864434386",
+  "name": "内容1003",
+  "resourceId": 20987275,
+  "type": "判断题",
+  "startTime": 384,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容1004",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 69,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 3864891242,
+  "mid": "9117590146866247425975217",
+  "name": "内容1005",
+  "resourceId": 13126107,
+  "type": "判断题",
+  "startTime": 430,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1006",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 70,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8060361527,
+  "mid": "1212813094163238587311248",
+  "name": "内容1007",
+  "resourceId": 20248542,
+  "type": "判断题",
+  "startTime": 237,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容1008",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 71,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 6797562306,
+  "mid": "34081300381312713554379814",
+  "name": "内容1009",
+  "resourceId": 45515161,
+  "type": "判断题",
+  "startTime": 318,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1010",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 72,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 9206000258,
+  "mid": "2076665131319864135145759",
+  "name": "内容1011",
+  "resourceId": 82417348,
+  "type": "单选题",
+  "startTime": 338,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1012",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容1013"
+   },
+   {
+    "name": "B",
+    "description": "内容1014"
+   },
+   {
+    "name": "C",
+    "description": "内容1015"
+   },
+   {
+    "name": "D",
+    "description": "内容1016"
+   }
+  ]
+ },
+ {
+  "vi": 73,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8803254621,
+  "mid": "61160489788291040286645172",
+  "name": "内容1017",
+  "resourceId": 68229172,
+  "type": "判断题",
+  "startTime": 581,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容1018",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 74,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 6592148093,
+  "mid": "7483484735854716140281211",
+  "name": "内容1019",
+  "resourceId": 14977806,
+  "type": "判断题",
+  "startTime": 283,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容1020",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 75,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 1040406852,
+  "mid": "31774943143381172042019",
+  "name": "内容1021",
+  "resourceId": 80584001,
+  "type": "判断题",
+  "startTime": 1027,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1022",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 76,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 4768533001,
+  "mid": "385515161808762044767037",
+  "name": "内容1023",
+  "resourceId": 20940807,
+  "type": "判断题",
+  "startTime": 520,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容1024",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 77,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8008075224,
+  "mid": "90680726382354346762433265",
+  "name": "内容1025",
+  "resourceId": 15697894,
+  "type": "判断题",
+  "startTime": 314,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容1026",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 78,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 4632193170,
+  "mid": "7206553869240768637806737",
+  "name": "内容1027",
+  "resourceId": 20530451,
+  "type": "单选题",
+  "startTime": 760,
+  "letters": [
+   "D"
+  ],
+  "src": "bank",
+  "q": "内容1028",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容1029"
+   },
+   {
+    "name": "B",
+    "description": "内容1030"
+   },
+   {
+    "name": "C",
+    "description": "内容1031"
+   },
+   {
+    "name": "D",
+    "description": "内容1032"
+   }
+  ]
+ },
+ {
+  "vi": 79,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 2287657121,
+  "mid": "5979156206138321862953154",
+  "name": "内容1033",
+  "resourceId": 28579714,
+  "type": "判断题",
+  "startTime": 351,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1034",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 80,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 1699864502,
+  "mid": "34706883150921614087613677",
+  "name": "内容1035",
+  "resourceId": 98338602,
+  "type": "判断题",
+  "startTime": 411,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容1036",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 81,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 2710896627,
+  "mid": "1021462107857503484347896",
+  "name": "内容1037",
+  "resourceId": 20414489,
+  "type": "判断题",
+  "startTime": 259,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1038",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 82,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 3154497722,
+  "mid": "830970120455582735704596",
+  "name": "内容1039",
+  "resourceId": 17517327,
+  "type": "单选题",
+  "startTime": 199,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容1040",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容1041"
+   },
+   {
+    "name": "B",
+    "description": "内容1042"
+   },
+   {
+    "name": "C",
+    "description": "内容1043"
+   },
+   {
+    "name": "D",
+    "description": "内容1044"
+   }
+  ]
+ },
+ {
+  "vi": 83,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 9468882718,
+  "mid": "91447753359798089042226165",
+  "name": "内容1045",
+  "resourceId": 33095229,
+  "type": "单选题",
+  "startTime": 368,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1046",
+  "opts": [
+   {
+    "name": "A",
+    "description": "内容1047"
+   },
+   {
+    "name": "B",
+    "description": "内容1048"
+   },
+   {
+    "name": "C",
+    "description": "内容1049"
+   },
+   {
+    "name": "D",
+    "description": "内容1050"
+   }
+  ]
+ },
+ {
+  "vi": 84,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 7247418162,
+  "mid": "776546352663309866205052",
+  "name": "内容1051",
+  "resourceId": 68012281,
+  "type": "判断题",
+  "startTime": 514,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1052",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 85,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 4723582015,
+  "mid": "7399416636781724479778591",
+  "name": "内容1053",
+  "resourceId": 23236663,
+  "type": "判断题",
+  "startTime": 525,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1054",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 86,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8364771677,
+  "mid": "33006649557806257822513100",
+  "name": "内容1055",
+  "resourceId": 16729609,
+  "type": "判断题",
+  "startTime": 433,
+  "letters": [
+   "A"
+  ],
+  "src": "manual-override",
+  "q": "内容1056",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 87,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 8753496087,
+  "mid": "1145566835068606068714027",
+  "name": "内容1057",
+  "resourceId": 11201788,
+  "type": "判断题",
+  "startTime": 349,
+  "letters": [
+   "A"
+  ],
+  "src": "bank",
+  "q": "内容1058",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 88,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 3367334625,
+  "mid": "5064541857995160557847703",
+  "name": "内容1059",
+  "resourceId": 36486209,
+  "type": "判断题",
+  "startTime": 407,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1060",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 89,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 9981248092,
+  "mid": "71177793648763937880042093",
+  "name": "内容1061",
+  "resourceId": 34610152,
+  "type": "判断题",
+  "startTime": 457,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1062",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ },
+ {
+  "vi": 90,
+  "qi": 0,
+  "clazzId": "977918952",
+  "kid": 4640855435,
+  "mid": "78113572710110598865268085",
+  "name": "内容1063",
+  "resourceId": 54563692,
+  "type": "判断题",
+  "startTime": 346,
+  "letters": [
+   "B"
+  ],
+  "src": "bank",
+  "q": "内容1064",
+  "opts": [
+   {
+    "name": "A",
+    "description": "对"
+   },
+   {
+    "name": "B",
+    "description": "错"
+   }
+  ]
+ }
+]

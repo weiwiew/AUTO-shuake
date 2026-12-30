@@ -1,0 +1,17 @@
+{
+ "kid": "2375014623",
+ "workid": "0315d6412e932149fcddc840f57420d1",
+ "jobid": "work-0315d6412e932149fcddc840f57420d1",
+ "course": "课程H",
+ "section": "内容2002",
+ "quiz": "内容632",
+ "note": "单选题：问的是表述**错误**的那一项。选项和「提交」都由你本人点。",
+ "answers": {
+  "1": {
+   "answer": "B",
+   "text": "内容2008",
+   "explain": "内容2009",
+   "confidence": "high"
+  }
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "977918952": {
+  "name": "课程B",
+  "clazzId": "977918952",
+  "courseId": "836533200",
+  "studySrc": "https://stat2-ans.chaoxing.com/study-data/index?courseid=836533200&clazzid=977918952&cpi=819791009&ut=s&t=1797741272915&userId=829361457&enc2=44182abe0d73a9ae0e8fed9eadadf283&stuenc=ef4ab4dede380316d321c4ebe67dda2c",
+  "studyTasks": [
+   {
+    "label": "章节测验",
+    "rate": "69/69"
+   },
+   {
+    "label": "在线考试",
+    "rate": "0/1"
+   },
+   {
+    "label": "课程作业",
+    "rate": "0/0"
+   },
+   {
+    "label": "AI实践",
+    "rate": "0/0"
+   },
+   {
+    "label": "互动测验",
+    "rate": "2/69"
+   },
+   {
+    "label": "分组任务",
+    "rate": "0/0"
+   }
+  ],
+  "vars": {
+   "clazzid": 977918952,
+   "contextPath": "/stat2",
+   "courseId": 836533200,
+   "cpi": 819791009,
+   "jobEnc": "36b240ca1645a445f284e9a298f827ea"
+  },
+  "preview": {
+   "head": "内容2577",
+   "items": [
+    {
+     "text": "内容2578",
+     "width": "92.701%"
+    },
+    {
+     "text": "内容2579",
+     "width": "0%"
+    }
+   ],
+   "title": "内容2575",
+   "url": "https://stat2-ans.chaoxing.com/stat2/task/s/index?courseid=836533200&cpi=819791009&clazzid=977918952&ut=s&pEnc=36b240ca1645a445f284e9a298f827ea&"
+  }
+ },
+ "591017525": {
+  "name": "课程H",
+  "clazzId": "591017525",
+  "courseId": "883227242",
+  "studySrc": "https://stat2-ans.chaoxing.com/study-data/index?courseid=883227242&clazzid=591017525&cpi=819791009&ut=s&t=1797741262096&userId=829361457&enc2=d83d882335b03e58bc236eafa5d444f4&stuenc=961832c7768bae2c5e2ff8084a893693",
+  "studyTasks": [
+   {
+    "label": "章节测验",
+    "rate": "39/39"
+   },
+   {
+    "label": "在线考试",
+    "rate": "0/1"
+   },
+   {
+    "label": "课程作业",
+    "rate": "0/0"
+   },
+   {
+    "label": "AI实践",
+    "rate": "0/0"
+   },
+   {
+    "label": "互动测验",
+    "rate": "1/26"
+   },
+   {
+    "label": "分组任务",
+    "rate": "0/0"
+   }
+  ],
+  "vars": {
+   "clazzid": 591017525,
+   "contextPath": "/stat2",
+   "courseId": 883227242,
+   "cpi": 819791009,
+   "jobEnc": "361ab00c5ffcfc92bdf87e87986f4208"
+  },
+  "preview": {
+   "head": "内容2580",
+   "items": [
+    {
+     "text": "内容2581",
+     "width": "95.4344%"
+    },
+    {
+     "text": "内容2582",
+     "width": "10%"
+    }
+   ],
+   "title": "内容2575",
+   "url": "https://stat2-ans.chaoxing.com/stat2/task/s/index?courseid=883227242&cpi=819791009&clazzid=591017525&ut=s&pEnc=361ab00c5ffcfc92bdf87e87986f4208&"
+  }
+ },
+ "396258763": {
+  "name": "课程C",
+  "clazzId": "396258763",
+  "courseId": "706234487",
+  "studySrc": "https://stat2-ans.chaoxing.com/study-data/index?courseid=706234487&clazzid=396258763&cpi=781720129&ut=s&t=1797741218062&userId=829361457&enc2=52ab5de434ae5763f8607a7af95afe04&stuenc=8c7b2f99ac6420c5fb253796d6162941",
+  "studyTasks": [
+   {
+    "label": "章节测验",
+    "rate": "0/0"
+   },
+   {
+    "label": "在线考试",
+    "rate": "0/0"
+   },
+   {
+    "label": "课程作业",
+    "rate": "0/0"
+   },
+   {
+    "label": "AI实践",
+    "rate": "0/0"
+   },
+   {
+    "label": "互动测验",
+    "rate": "0/0"
+   },
+   {
+    "label": "分组任务",
+    "rate": "0/0"
+   }
+  ],
+  "vars": {
+   "clazzid": 396258763,
+   "contextPath": "/stat2",
+   "courseId": 706234487,
+   "cpi": 781720129,
+   "jobEnc": "d30c06f4d03cea67bb3e6c0629f8a6ce"
+  },
+  "preview": {
+   "head": "内容2583",
+   "items": [
+    {
+     "text": "内容2584",
+     "width": "46.3572%"
+    },
+    {
+     "text": "内容2585",
+     "width": null
+    }
+   ],
+   "title": "内容2575",
+   "url": "https://stat2-ans.chaoxing.com/stat2/task/s/index?courseid=706234487&cpi=781720129&clazzid=396258763&ut=s&pEnc=d30c06f4d03cea67bb3e6c0629f8a6ce&"
+  }
+ },
+ "713362901": {
+  "name": "课程E",
+  "clazzId": "713362901",
+  "courseId": "786978665",
+  "studySrc": "https://stat2-ans.chaoxing.com/study-data/index?courseid=786978665&clazzid=713362901&cpi=819791009&ut=s&t=1797741185355&userId=829361457&enc2=ec72dc683e585048842e9e69334e087d&stuenc=415bf450544f1b029fc5eb0791c04e39",
+  "studyTasks": [
+   {
+    "label": "章节测验",
+    "rate": "1/1"
+   },
+   {
+    "label": "在线考试",
+    "rate": "0/0"
+   },
+   {
+    "label": "课程作业",
+    "rate": "5/6"
+   },
+   {
+    "label": "AI实践",
+    "rate": "0/0"
+   },
+   {
+    "label": "互动测验",
+    "rate": "0/0"
+   },
+   {
+    "label": "分组任务",
+    "rate": "0/0"
+   }
+  ],
+  "vars": {
+   "clazzid": 713362901,
+   "contextPath": "/stat2",
+   "courseId": 786978665,
+   "cpi": 819791009,
+   "jobEnc": "9daa78b25313cb50b2fe99f8d08688f9"
+  },
+  "preview": {
+   "head": "内容2586",
+   "items": [
+    {
+     "text": "内容2587",
+     "width": "47.9409%"
+    },
+    {
+     "text": "内容2588",
+     "width": "71.6667%"
+    }
+   ],
+   "title": "内容2575",
+   "url": "https://stat2-ans.chaoxing.com/stat2/task/s/index?courseid=786978665&cpi=819791009&clazzid=713362901&ut=s&pEnc=9daa78b25313cb50b2fe99f8d08688f9&"
+  }
+ },
+ "987846156": {
+  "name": "课程G",
+  "clazzId": "987846156",
+  "courseId": "346816620",
+  "studySrc": "https://stat2-ans.chaoxing.com/study-data/index?courseid=346816620&clazzid=987846156&cpi=781720129&ut=s&t=1797741251269&userId=829361457&enc2=7792b240925018746f843f07598b3196&stuenc=5dd0f592a07987447a81b39e7e63aea9",
+  "studyTasks": [
+   {
+    "label": "章节测验",
+    "rate": "0/0"
+   },
+   {
+    "label": "在线考试",
+    "rate": "0/0"
+   },
+   {
+    "label": "课程作业",
+    "rate": "2/2"
+   },
+   {
+    "label": "AI实践",
+    "rate": "0/0"
+   },
+   {
+    "label": "互动测验",
+    "rate": "0/0"
+   },
+   {
+    "label": "分组任务",
+    "rate": "6/6"
+   }
+  ],
+  "vars": {
+   "clazzid": 987846156,
+   "contextPath": "/stat2",
+   "courseId": 346816620,
+   "cpi": 781720129,
+   "jobEnc": "18d2cc259c4a9a83521ffbbd2125648c"
+  },
+  "preview": {
+   "head": "内容2589",
+   "items": [
+    {
+     "text": "内容2590",
+     "width": "52.1935%"
+    },
+    {
+     "text": "内容2591",
+     "width": "70%"
+    }
+   ],
+   "title": "内容2575",
+   "url": "https://stat2-ans.chaoxing.com/stat2/task/s/index?courseid=346816620&cpi=781720129&clazzid=987846156&ut=s&pEnc=18d2cc259c4a9a83521ffbbd2125648c&"
+  }
+ },
+ "666906414": {
+  "name": "课程A",
+  "clazzId": "666906414",
+  "courseId": "300575395",
+  "studySrc": "https://stat2-ans.chaoxing.com/study-data/index?courseid=300575395&clazzid=666906414&cpi=781720129&ut=s&t=1797741240464&userId=829361457&enc2=b3c1671864742f0fdcc76d5d9a6a4b4b&stuenc=8bae4e453f216a2605faefcc3b1116a7",
+  "studyTasks": [
+   {
+    "label": "章节测验",
+    "rate": "2/2"
+   },
+   {
+    "label": "在线考试",
+    "rate": "3/3"
+   },
+   {
+    "label": "课程作业",
+    "rate": "1/1"
+   },
+   {
+    "label": "AI实践",
+    "rate": "0/0"
+   },
+   {
+    "label": "互动测验",
+    "rate": "0/0"
+   },
+   {
+    "label": "分组任务",
+    "rate": "1/1"
+   }
+  ],
+  "vars": {
+   "clazzid": 666906414,
+   "contextPath": "/stat2",
+   "courseId": 300575395,
+   "cpi": 781720129,
+   "jobEnc": "1288afcdc30e139c083300913bde0f19"
+  },
+  "preview": {
+   "head": "内容2592",
+   "items": [
+    {
+     "text": "内容2593",
+     "width": "48.1166%"
+    },
+    {
+     "text": "内容2594",
+     "width": "30%"
+    }
+   ],
+   "title": "内容2575",
+   "url": "https://stat2-ans.chaoxing.com/stat2/task/s/index?courseid=300575395&cpi=781720129&clazzid=666906414&ut=s&pEnc=1288afcdc30e139c083300913bde0f19&"
+  }
+ },
+ "824989892": {
+  "name": "课程F",
+  "clazzId": "824989892",
+  "courseId": "283193511",
+  "studySrc": "https://stat2-ans.chaoxing.com/study-data/index?courseid=283193511&clazzid=824989892&cpi=781720129&ut=s&t=1797741207237&userId=829361457&enc2=31dbeb371e9b56b18d800fd81430b100&stuenc=60ab66a11bb71e0bc4537283358d04b9",
+  "studyTasks": [
+   {
+    "label": "章节测验",
+    "rate": "0/0"
+   },
+   {
+    "label": "在线考试",
+    "rate": "0/0"
+   },
+   {
+    "label": "课程作业",
+    "rate": "0/0"
+   },
+   {
+    "label": "AI实践",
+    "rate": "0/0"
+   },
+   {
+    "label": "互动测验",
+    "rate": "0/0"
+   },
+   {
+    "label": "分组任务",
+    "rate": "0/0"
+   }
+  ],
+  "vars": {
+   "clazzid": 824989892,
+   "contextPath": "/stat2",
+   "courseId": 283193511,
+   "cpi": 781720129,
+   "jobEnc": "3225a3d4267231cff01af1e8af04a8d5"
+  },
+  "preview": {
+   "head": "内容2595",
+   "items": [
+    {
+     "text": "内容2596",
+     "width": null
+    },
+    {
+     "text": "内容2579",
+     "width": "0%"
+    }
+   ],
+   "title": "内容2575",
+   "url": "https://stat2-ans.chaoxing.com/stat2/task/s/index?courseid=283193511&cpi=781720129&clazzid=824989892&ut=s&pEnc=3225a3d4267231cff01af1e8af04a8d5&"
+  }
+ },
+ "186845960": {
+  "name": "课程A",
+  "clazzId": "186845960",
+  "courseId": "300575395",
+  "studySrc": "https://stat2-ans.chaoxing.com/study-data/index?courseid=300575395&clazzid=186845960&cpi=781720129&ut=s&t=1797741196359&userId=829361457&enc2=4aa0b6c1c7bc529874dd40867680948d&stuenc=dcc27549850189871e64591185e2783e",
+  "studyTasks": [
+   {
+    "label": "章节测验",
+    "rate": "2/2"
+   },
+   {
+    "label": "在线考试",
+    "rate": "0/0"
+   },
+   {
+    "label": "课程作业",
+    "rate": "4/4"
+   },
+   {
+    "label": "AI实践",
+    "rate": "0/0"
+   },
+   {
+    "label": "互动测验",
+    "rate": "0/0"
+   },
+   {
+    "label": "分组任务",
+    "rate": "0/0"
+   }
+  ],
+  "vars": {
+   "clazzid": 186845960,
+   "contextPath": "/stat2",
+   "courseId": 300575395,
+   "cpi": 781720129,
+   "jobEnc": "31b191600d030a39f7044e7eab6a86ff"
+  },
+  "preview": {
+   "head": "内容2597",
+   "items": [
+    {
+     "text": "内容2598",
+     "width": "46.9452%"
+    },
+    {
+     "text": "内容2599",
+     "width": "40%"
+    }
+   ],
+   "title": "内容2575",
+   "url": "https://stat2-ans.chaoxing.com/stat2/task/s/index?courseid=300575395&cpi=781720129&clazzid=186845960&ut=s&pEnc=31b191600d030a39f7044e7eab6a86ff&"
+  }
+ }
+}

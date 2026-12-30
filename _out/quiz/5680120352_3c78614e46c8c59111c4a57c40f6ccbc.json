@@ -1,0 +1,84 @@
+{
+ "kid": "5680120352",
+ "course": "课程H",
+ "section": "内容2075",
+ "unit": "内容630",
+ "entry": {
+  "kid": "5680120352",
+  "card": 1,
+  "jobid": "work-3c78614e46c8c59111c4a57c40f6ccbc",
+  "workid": "3c78614e46c8c59111c4a57c40f6ccbc",
+  "worktype": "workA",
+  "title": "内容628",
+  "enc": "0bc4a9227cf50c32c908f85137fb3f98",
+  "done": false,
+  "answer_url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=883227242&workAnswerId=92441113&workId=82423899&api=1&knowledgeid=5680120352&classId=591017525&oldWorkId=3c78614e46c8c59111c4a57c40f6ccbc&jobid=work-3c78614e46c8c59111c4a57c40f6ccbc&type=&isphone=false&submit=false&enc=0bc4a9227cf50c32c908f85137fb3f98&cpi=819791009&mooc2=1&skipHeader=true&originJobId=work-3c78614e46c8c59111c4a57c40f6ccbc&fromType=&wMicroNodeId=0",
+  "ktoken": "5ed44254927ca5db9007112b96481291"
+ },
+ "url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=883227242&workAnswerId=92441113&workId=82423899&api=1&knowledgeid=5680120352&classId=591017525&oldWorkId=3c78614e46c8c59111c4a57c40f6ccbc&jobid=work-3c78614e46c8c59111c4a57c40f6ccbc&type=&isphone=false&submit=false&enc=0bc4a9227cf50c32c908f85137fb3f98&cpi=819791009&mooc2=1&skipHeader=true&originJobId=work-3c78614e46c8c59111c4a57c40f6ccbc&fromType=&wMicroNodeId=0",
+ "title": "内容1941",
+ "heads": [
+  "内容2042",
+  "内容2055"
+ ],
+ "count": 2,
+ "shots": [
+  "./_out\\shots\\quiz_5680120352_3c78614e46c8c59111c4a57c40f6ccbc.png",
+  "./_out\\shots\\quiz_5680120352_3c78614e46c8c59111c4a57c40f6ccbc_q1.png",
+  "./_out\\shots\\quiz_5680120352_3c78614e46c8c59111c4a57c40f6ccbc_q2.png"
+ ],
+ "questions": [
+  {
+   "n": "1",
+   "type": "【判断题】",
+   "stem": "内容2076",
+   "stemRaw": "内容2076",
+   "options": [
+    {
+     "letter": "true",
+     "text": "对",
+     "textRaw": "对"
+    },
+    {
+     "letter": "false",
+     "text": "错",
+     "textRaw": "错"
+    }
+   ],
+   "inputs": [],
+   "qid": "431066035"
+  },
+  {
+   "n": "2",
+   "type": "【多选题】",
+   "stem": "内容2077",
+   "stemRaw": "内容2077",
+   "options": [
+    {
+     "letter": "",
+     "text": "内容2078",
+     "textRaw": "内容2078"
+    },
+    {
+     "letter": "",
+     "text": "内容2079",
+     "textRaw": "内容2079"
+    },
+    {
+     "letter": "",
+     "text": "内容2080",
+     "textRaw": "内容2080"
+    },
+    {
+     "letter": "",
+     "text": "内容2081",
+     "textRaw": "内容2081"
+    }
+   ],
+   "inputs": [],
+   "qid": "431189684"
+  }
+ ],
+ "hints": [],
+ "fontMapSize": 0
+}

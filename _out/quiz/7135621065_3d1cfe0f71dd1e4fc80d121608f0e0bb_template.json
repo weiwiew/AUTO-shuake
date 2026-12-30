@@ -1,0 +1,23 @@
+{
+ "kid": "7135621065",
+ "workid": "3d1cfe0f71dd1e4fc80d121608f0e0bb",
+ "jobid": "work-3d1cfe0f71dd1e4fc80d121608f0e0bb",
+ "course": "课程A",
+ "section": "内容36",
+ "quiz": "内容1941",
+ "note": "解析仅供参考；勾选和「提交」都由你本人操作 —— 工具不会替你交卷。",
+ "answers": {
+  "1": {
+   "answer": "",
+   "text": "",
+   "explain": "",
+   "confidence": "high"
+  },
+  "2": {
+   "answer": "",
+   "text": "",
+   "explain": "",
+   "confidence": "high"
+  }
+ }
+}

@@ -1,0 +1,5130 @@
+{
+ "collectedAt": "2026-12-19 20:17:54",
+ "via": "ZCode 内置浏览器 (iab)",
+ "source": "https://mooc2-ans.chaoxing.com/visit/interaction?s=b0f54291bc4977a78d1ca074a7543b34",
+ "courses": [
+  {
+   "clazzId": "713362901",
+   "courseId": "786978665",
+   "href": "https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=786978665&clazzid=713362901&cpi=819791009&ismooc2=1&v=2",
+   "name": "课程E",
+   "percentText": "96%",
+   "personId": "819791009",
+   "progressText": "任务点进度: 132/137",
+   "done": 132,
+   "total": 137,
+   "percent": 96,
+   "chapters": [
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "115437875",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容360",
+       "number": "1.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6800999179",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容361",
+       "number": "1.1.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3274857370",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容362",
+       "number": "1.1.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6168684466",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容363",
+       "number": "1.1.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9523012602",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容364",
+       "number": "1.1.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6894974274",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容365",
+       "number": "1.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8297527047",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容366",
+       "number": "1.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2858572977",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容367",
+       "number": "1.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1241836927",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容368",
+       "number": "1.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2873426032",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容369",
+       "number": "1.5.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5411610397",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容370",
+       "number": "1.5.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3510993287",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容371",
+       "number": "1.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3115648655",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容372",
+       "number": "1.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4595431970",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容373",
+       "number": "1.8",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6132148776",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容374",
+       "number": "1.9",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3523476122",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容375",
+       "number": "1.9.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4746287695",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容376",
+       "number": "1.9.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4664989456",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容377",
+       "number": "1.9.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6808860701",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容378",
+       "number": "1.9.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4433337780",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容379",
+       "number": "1.9.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2205407981",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容380",
+       "number": "1.9.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6183778778",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "章节测验",
+       "number": "1.9.7",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2619049456",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容381",
+       "number": "1.10",
+       "pending": 0
+      }
+     ],
+     "title": "内容382"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "330817479",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容383",
+       "number": "2.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "824793063",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容384",
+       "number": "2.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "413207320",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容385",
+       "number": "2.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8000015542",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容386",
+       "number": "2.3.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "135569234",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容387",
+       "number": "2.3.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "167289814",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容388",
+       "number": "2.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "296590901",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容389",
+       "number": "2.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "752441372",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容390",
+       "number": "2.5.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "825817120",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容391",
+       "number": "2.5.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "907095656",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容392",
+       "number": "2.5.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "662158545",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容393",
+       "number": "2.5.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "911517705",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容394",
+       "number": "2.5.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "954440557",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容395",
+       "number": "2.5.5.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "676593770",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容396",
+       "number": "2.5.5.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "203916754",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容397",
+       "number": "2.5.5.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3101446124",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容398",
+       "number": "2.6",
+       "pending": 1
+      }
+     ],
+     "title": "内容399"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "2661764328",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容400",
+       "number": "3.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8445093541",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容401",
+       "number": "3.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9719224504",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容402",
+       "number": "3.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "833567378",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容403",
+       "number": "3.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "127059748",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容404",
+       "number": "3.4.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "419468552",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容405",
+       "number": "3.4.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6388073341",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容406",
+       "number": "3.4.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "535726549",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容407",
+       "number": "3.4.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4794982074",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容408",
+       "number": "3.4.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8493614852",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容409",
+       "number": "3.4.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3997308546",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容410",
+       "number": "3.4.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4232765631",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容411",
+       "number": "3.4.8",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9925686409",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容412",
+       "number": "3.4.9",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3355907235",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容413",
+       "number": "3.4.10",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8936587203",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容414",
+       "number": "3.4.11",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8352561939",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容415",
+       "number": "3.4.12",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6850537941",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容416",
+       "number": "3.4.13",
+       "pending": 0
+      }
+     ],
+     "title": "内容417"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "343271761",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容418",
+       "number": "4.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "116688194",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容419",
+       "number": "4.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "536672373",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容420",
+       "number": "4.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "653659849",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容421",
+       "number": "4.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "619910084",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容422",
+       "number": "4.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "379092335",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容423",
+       "number": "4.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "494635304",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容424",
+       "number": "4.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "362103323",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容425",
+       "number": "4.8",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "217816039",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容426",
+       "number": "4.9",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "296023124",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容427",
+       "number": "4.10",
+       "pending": 0
+      }
+     ],
+     "title": "内容428"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "391407657",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容429",
+       "number": "5.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1043327880",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容430",
+       "number": "5.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "215907114",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容431",
+       "number": "5.3",
+       "pending": 0
+      }
+     ],
+     "title": "内容432"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "910249674",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容433",
+       "number": "6.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "888648538",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容434",
+       "number": "6.1.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "694048149",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容435",
+       "number": "6.1.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "591525743",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容436",
+       "number": "6.1.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "280692791",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容437",
+       "number": "6.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "937916017",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容438",
+       "number": "6.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "215285603",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容439",
+       "number": "6.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "264349297",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容440",
+       "number": "6.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "614560183",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容441",
+       "number": "6.6",
+       "pending": 0
+      }
+     ],
+     "title": "内容442"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "558908958",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容443",
+       "number": "7.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "279553133",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容444",
+       "number": "7.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "866670786",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容445",
+       "number": "7.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "528367122",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容446",
+       "number": "7.4",
+       "pending": 0
+      }
+     ],
+     "title": "内容447"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "556328295",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容448",
+       "number": "8.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "971872464",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容449",
+       "number": "8.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "650105048",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容450",
+       "number": "8.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "144486629",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容451",
+       "number": "8.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "907822845",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容452",
+       "number": "8.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "139288122",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容453",
+       "number": "8.6",
+       "pending": 0
+      }
+     ],
+     "title": "内容454"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "455646428",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容455",
+       "number": "9.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "264725097",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容456",
+       "number": "9.1.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "206605599",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容457",
+       "number": "9.1.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "950025944",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容458",
+       "number": "9.1.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "650262889",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容459",
+       "number": "9.1.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "643268289",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容460",
+       "number": "9.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "791336575",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容461",
+       "number": "9.2.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "771424606",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容462",
+       "number": "9.2.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "477940893",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容463",
+       "number": "9.2.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "790564972",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容464",
+       "number": "9.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "101402559",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容465",
+       "number": "9.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "925535224",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容466",
+       "number": "9.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "851124055",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容467",
+       "number": "9.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "568968495",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容468",
+       "number": "9.7",
+       "pending": 0
+      }
+     ],
+     "title": "内容469"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "689343289",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容470",
+       "number": "10.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "637287434",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容471",
+       "number": "10.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "426934740",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容472",
+       "number": "10.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "561322334",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容473",
+       "number": "10.4",
+       "pending": 0
+      }
+     ],
+     "title": "内容474"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "119951447",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容475",
+       "number": "11.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "667840144",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容476",
+       "number": "11.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "830864148",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容477",
+       "number": "11.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "462570693",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容478",
+       "number": "11.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "192505411",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容479",
+       "number": "11.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "903067961",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容480",
+       "number": "11.6",
+       "pending": 0
+      }
+     ],
+     "title": "内容424"
+    },
+    {
+     "layout": "new",
+     "sections": [],
+     "title": "内容422"
+    },
+    {
+     "layout": "new",
+     "sections": [],
+     "title": "内容420"
+    },
+    {
+     "layout": "new",
+     "sections": [],
+     "title": "内容481"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "821052741",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容482",
+       "number": "15.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "819376555",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容483",
+       "number": "15.1.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "632393542",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容484",
+       "number": "15.1.1.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "358150127",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容485",
+       "number": "15.1.1.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "963266363",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容486",
+       "number": "15.1.1.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "440369221",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容487",
+       "number": "15.1.1.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "857553499",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容488",
+       "number": "15.1.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "223458160",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容489",
+       "number": "15.1.2.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "501624895",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容490",
+       "number": "15.1.2.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "549194054",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容491",
+       "number": "15.1.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "406410096",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容492",
+       "number": "15.1.3.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "334780628",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容493",
+       "number": "15.1.3.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "837456897",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容494",
+       "number": "15.1.3.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "100387803",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容495",
+       "number": "15.1.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "636838237",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容496",
+       "number": "15.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "813325565",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容497",
+       "number": "15.3",
+       "pending": 0
+      }
+     ],
+     "title": "内容498"
+    },
+    {
+     "layout": "new",
+     "sections": [],
+     "title": "内容499"
+    }
+   ],
+   "pendingTotal": 5,
+   "sectionCount": 128,
+   "missingCount": 123,
+   "layout": "new",
+   "pageDone": 132,
+   "pageTotal": 137,
+   "pageSummaryText": "已完成任务点: 132/137"
+  },
+  {
+   "clazzId": "186845960",
+   "courseId": "300575395",
+   "href": "https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=300575395&clazzid=186845960&cpi=781720129&ismooc2=1&v=2",
+   "name": "课程A",
+   "percentText": "0%",
+   "personId": "781720129",
+   "progressText": "任务点进度: 0/119",
+   "done": 0,
+   "total": 119,
+   "percent": 0,
+   "chapters": [
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "9532248714",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容500",
+       "number": "1.1",
+       "pending": 7
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9448796302",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容501",
+       "number": "1.2",
+       "pending": 5
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4698989567",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容502",
+       "number": "1.3",
+       "pending": 3
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2509670171",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "1.4",
+       "pending": 0
+      }
+     ],
+     "title": "内容504"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "2708917834",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容505",
+       "number": "2.1",
+       "pending": 2
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7135621065",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容506",
+       "number": "2.2",
+       "pending": 2
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6915836830",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容507",
+       "number": "2.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5853989584",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容508",
+       "number": "2.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5872883528",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容509",
+       "number": "2.5",
+       "pending": 1
+      }
+     ],
+     "title": "内容510"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3974107895",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容511",
+       "number": "3.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2715394635",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容512",
+       "number": "3.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1562053621",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容513",
+       "number": "3.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1965130253",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容514",
+       "number": "3.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1744463200",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容515",
+       "number": "3.5",
+       "pending": 1
+      }
+     ],
+     "title": "内容516"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3543342695",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容517",
+       "number": "4.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2669409288",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容518",
+       "number": "4.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6226005308",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容519",
+       "number": "4.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5112345920",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容520",
+       "number": "4.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6764767947",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容521",
+       "number": "4.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6722157526",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容522",
+       "number": "4.6",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7949028342",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容523",
+       "number": "4.7",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3809220310",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容524",
+       "number": "4.8",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9285713583",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容525",
+       "number": "4.9",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1747538463",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容526",
+       "number": "4.10",
+       "pending": 1
+      }
+     ],
+     "title": "内容527"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "6597949094",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容528",
+       "number": "5.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8498256807",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容529",
+       "number": "5.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2439502396",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容530",
+       "number": "5.3",
+       "pending": 4
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9938638783",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容531",
+       "number": "5.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9831784770",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容532",
+       "number": "5.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1466418054",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容533",
+       "number": "5.6",
+       "pending": 2
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6763597695",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "5.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2505453159",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容534",
+       "number": "5.8",
+       "pending": 2
+      }
+     ],
+     "title": "内容535"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1957856941",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容528",
+       "number": "6.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7063911967",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容536",
+       "number": "6.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8428978387",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容537",
+       "number": "6.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6544478885",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容538",
+       "number": "6.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8956785814",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容539",
+       "number": "6.5",
+       "pending": 2
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5864435469",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容540",
+       "number": "6.6",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5810383908",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容541",
+       "number": "6.7",
+       "pending": 4
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9848840927",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容542",
+       "number": "6.8",
+       "pending": 6
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6760433927",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "6.9",
+       "pending": 0
+      }
+     ],
+     "title": "内容543"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1928705241",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容544",
+       "number": "7.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7899202433",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容545",
+       "number": "7.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3855969202",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容546",
+       "number": "7.3",
+       "pending": 1
+      }
+     ],
+     "title": "内容547"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8570040654",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容548",
+       "number": "8.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2426585398",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容549",
+       "number": "8.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8415225501",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容550",
+       "number": "8.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3587564353",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容551",
+       "number": "8.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1151708594",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容552",
+       "number": "8.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4567317734",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容553",
+       "number": "8.6",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9478443262",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容554",
+       "number": "8.7",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6917806572",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容407",
+       "number": "8.8",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2062740589",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容555",
+       "number": "8.9",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9334347211",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容556",
+       "number": "8.10",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7285794378",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容557",
+       "number": "8.11",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2265874242",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容558",
+       "number": "8.12",
+       "pending": 1
+      }
+     ],
+     "title": "内容559"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "7568872721",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容528",
+       "number": "9.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4605582364",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容560",
+       "number": "9.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3853462866",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容561",
+       "number": "9.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7097871281",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容562",
+       "number": "9.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2012336197",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容563",
+       "number": "9.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9335573909",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容564",
+       "number": "9.6",
+       "pending": 4
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4570653044",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容565",
+       "number": "9.7",
+       "pending": 2
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5331879747",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "9.8",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6510900033",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容559",
+       "number": "9.9",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8404527538",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容558",
+       "number": "9.9.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容566"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "6709603793",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容528",
+       "number": "10.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1245500432",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容409",
+       "number": "10.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6326920829",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容567",
+       "number": "10.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7588554253",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容568",
+       "number": "10.4",
+       "pending": 3
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6839457643",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容569",
+       "number": "10.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7075190896",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容570",
+       "number": "10.6",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8951346737",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "10.7",
+       "pending": 0
+      }
+     ],
+     "title": "内容571"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "4091559763",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容572",
+       "number": "11.1",
+       "pending": 4
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1962860448",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容573",
+       "number": "11.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2324257490",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容574",
+       "number": "11.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9511471872",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容575",
+       "number": "11.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4056022394",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容576",
+       "number": "11.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5104162335",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "11.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3802906947",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容577",
+       "number": "11.7",
+       "pending": 10
+      }
+     ],
+     "title": "内容578"
+    }
+   ],
+   "pendingTotal": 119,
+   "sectionCount": 80,
+   "missingCount": 7,
+   "layout": "new",
+   "pageDone": 0,
+   "pageTotal": 119,
+   "pageSummaryText": "已完成任务点: 0/119"
+  },
+  {
+   "clazzId": "824989892",
+   "courseId": "283193511",
+   "href": "https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=283193511&clazzid=824989892&cpi=781720129&ismooc2=1&v=2",
+   "name": "课程F",
+   "percentText": null,
+   "personId": "781720129",
+   "progressText": null,
+   "done": null,
+   "total": null,
+   "percent": null,
+   "chapters": [],
+   "pendingTotal": 0,
+   "sectionCount": 0,
+   "empty": true
+  },
+  {
+   "clazzId": "396258763",
+   "courseId": "706234487",
+   "href": "https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=706234487&clazzid=396258763&cpi=781720129&ismooc2=1&v=2",
+   "name": "课程C",
+   "percentText": "0%",
+   "personId": "781720129",
+   "progressText": "任务点进度: 0/13",
+   "done": 0,
+   "total": 13,
+   "percent": 0,
+   "chapters": [
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1440459892",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容579",
+       "number": "1.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容579"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1140199857",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容580",
+       "number": "2.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容580"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "4644257059",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容581",
+       "number": "3.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容581"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "2078253959",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容582",
+       "number": "4.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容582"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1594806433",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容583",
+       "number": "5.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2532993614",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容584",
+       "number": "5.2",
+       "pending": 1
+      }
+     ],
+     "title": "内容585"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "2509780318",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容586",
+       "number": "6.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容586"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "7884867490",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容587",
+       "number": "7.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容587"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "7797963427",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容588",
+       "number": "8.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容588"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8557591110",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容589",
+       "number": "9.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容589"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "6912253722",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容590",
+       "number": "10.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容590"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1521837174",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容591",
+       "number": "11.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容591"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "4354206348",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容592",
+       "number": "12.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容592"
+    }
+   ],
+   "pendingTotal": 13,
+   "sectionCount": 13,
+   "missingCount": 0,
+   "layout": "new",
+   "pageDone": 0,
+   "pageTotal": 13,
+   "pageSummaryText": "已完成任务点: 0/13"
+  },
+  {
+   "clazzId": "666906414",
+   "courseId": "300575395",
+   "href": "https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=300575395&clazzid=666906414&cpi=781720129&ismooc2=1&v=2",
+   "name": "课程A",
+   "percentText": "99%",
+   "personId": "781720129",
+   "progressText": "任务点进度: 118/119",
+   "done": 118,
+   "total": 119,
+   "percent": 99,
+   "chapters": [
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "9532248714",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容500",
+       "number": "1.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9448796302",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容501",
+       "number": "1.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4698989567",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容502",
+       "number": "1.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2509670171",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容503",
+       "number": "1.4",
+       "pending": 0
+      }
+     ],
+     "title": "内容504"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "2708917834",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容505",
+       "number": "2.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7135621065",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容506",
+       "number": "2.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6915836830",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容507",
+       "number": "2.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5853989584",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容508",
+       "number": "2.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5872883528",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容509",
+       "number": "2.5",
+       "pending": 0
+      }
+     ],
+     "title": "内容510"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3974107895",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容511",
+       "number": "3.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2715394635",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容512",
+       "number": "3.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1562053621",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容513",
+       "number": "3.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1965130253",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容514",
+       "number": "3.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1744463200",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容515",
+       "number": "3.5",
+       "pending": 0
+      }
+     ],
+     "title": "内容516"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3543342695",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容517",
+       "number": "4.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2669409288",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容518",
+       "number": "4.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6226005308",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容519",
+       "number": "4.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5112345920",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容520",
+       "number": "4.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6764767947",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容521",
+       "number": "4.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6722157526",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容522",
+       "number": "4.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7949028342",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容523",
+       "number": "4.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3809220310",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容524",
+       "number": "4.8",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9285713583",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容525",
+       "number": "4.9",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1747538463",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容526",
+       "number": "4.10",
+       "pending": 0
+      }
+     ],
+     "title": "内容527"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "6597949094",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容528",
+       "number": "5.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8498256807",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容529",
+       "number": "5.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2439502396",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容530",
+       "number": "5.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9938638783",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容531",
+       "number": "5.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9831784770",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容532",
+       "number": "5.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1466418054",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容533",
+       "number": "5.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6763597695",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "5.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2505453159",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容534",
+       "number": "5.8",
+       "pending": 0
+      }
+     ],
+     "title": "内容535"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1957856941",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容528",
+       "number": "6.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7063911967",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容536",
+       "number": "6.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8428978387",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容537",
+       "number": "6.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6544478885",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容538",
+       "number": "6.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8956785814",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容539",
+       "number": "6.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5864435469",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容540",
+       "number": "6.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5810383908",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容541",
+       "number": "6.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9848840927",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容542",
+       "number": "6.8",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6760433927",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "6.9",
+       "pending": 0
+      }
+     ],
+     "title": "内容543"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1928705241",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容544",
+       "number": "7.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7899202433",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容545",
+       "number": "7.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3855969202",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容546",
+       "number": "7.3",
+       "pending": 0
+      }
+     ],
+     "title": "内容547"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8570040654",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容548",
+       "number": "8.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2426585398",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容549",
+       "number": "8.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8415225501",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容550",
+       "number": "8.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3587564353",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容551",
+       "number": "8.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1151708594",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容552",
+       "number": "8.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4567317734",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容553",
+       "number": "8.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9478443262",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容554",
+       "number": "8.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6917806572",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容407",
+       "number": "8.8",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2062740589",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容555",
+       "number": "8.9",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9334347211",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容556",
+       "number": "8.10",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7285794378",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容557",
+       "number": "8.11",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2265874242",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容558",
+       "number": "8.12",
+       "pending": 0
+      }
+     ],
+     "title": "内容559"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "7568872721",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容528",
+       "number": "9.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4605582364",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容560",
+       "number": "9.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3853462866",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容561",
+       "number": "9.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7097871281",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容562",
+       "number": "9.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2012336197",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容563",
+       "number": "9.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9335573909",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容564",
+       "number": "9.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4570653044",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容565",
+       "number": "9.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5331879747",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "9.8",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6510900033",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容559",
+       "number": "9.9",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8404527538",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容558",
+       "number": "9.9.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容566"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "6709603793",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容528",
+       "number": "10.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1245500432",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容409",
+       "number": "10.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6326920829",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容567",
+       "number": "10.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7588554253",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容568",
+       "number": "10.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6839457643",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容569",
+       "number": "10.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7075190896",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容570",
+       "number": "10.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8951346737",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "10.7",
+       "pending": 0
+      }
+     ],
+     "title": "内容571"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "4091559763",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容572",
+       "number": "11.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1962860448",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容573",
+       "number": "11.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2324257490",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容574",
+       "number": "11.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9511471872",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容575",
+       "number": "11.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4056022394",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容576",
+       "number": "11.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5104162335",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容503",
+       "number": "11.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3802906947",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容577",
+       "number": "11.7",
+       "pending": 0
+      }
+     ],
+     "title": "内容578"
+    }
+   ],
+   "pendingTotal": 1,
+   "sectionCount": 80,
+   "missingCount": 79,
+   "layout": "new",
+   "pageDone": 118,
+   "pageTotal": 119,
+   "pageSummaryText": "已完成任务点: 118/119"
+  },
+  {
+   "clazzId": "987846156",
+   "courseId": "346816620",
+   "href": "https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=346816620&clazzid=987846156&cpi=781720129&ismooc2=1&v=2",
+   "name": "课程G",
+   "percentText": "100%",
+   "personId": "781720129",
+   "progressText": "任务点进度: 23/23",
+   "done": 23,
+   "total": 23,
+   "percent": 100,
+   "chapters": [
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "9980622260",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容593",
+       "number": "1.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1160798666",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容594",
+       "number": "1.2",
+       "pending": 0
+      }
+     ],
+     "title": "内容595"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "9509451277",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容579",
+       "number": "2.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容596"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1182061102",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容580",
+       "number": "3.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容597"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "5599742427",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容581",
+       "number": "4.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容598"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "7285178406",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容599",
+       "number": "5.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容600"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "5256606626",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容601",
+       "number": "6.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容602"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3499479334",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容603",
+       "number": "7.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容604"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3749238131",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容590",
+       "number": "8.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容605"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3456303639",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容589",
+       "number": "9.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容606"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3297513496",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容607",
+       "number": "10.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容608"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "7515386978",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容592",
+       "number": "11.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容609"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3668010011",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容610",
+       "number": "12.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容611"
+    }
+   ],
+   "pendingTotal": 0,
+   "sectionCount": 13,
+   "missingCount": 13,
+   "layout": "new",
+   "pageDone": 23,
+   "pageTotal": 23,
+   "pageSummaryText": "已完成任务点: 23/23"
+  },
+  {
+   "clazzId": "591017525",
+   "courseId": "883227242",
+   "href": "https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=883227242&clazzid=591017525&cpi=819791009&ismooc2=1&v=2",
+   "name": "课程H",
+   "percentText": "100%",
+   "personId": "819791009",
+   "progressText": "任务点进度: 78/78",
+   "done": 78,
+   "total": 78,
+   "percent": 100,
+   "chapters": [
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "7714112127",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容612",
+       "number": "1.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容613"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "6682066520",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容614",
+       "number": "2.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1666392183",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容615",
+       "number": "2.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8425043948",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容616",
+       "number": "2.3",
+       "pending": 0
+      }
+     ],
+     "title": "内容617"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1229260342",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容618",
+       "number": "3.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1208141844",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容619",
+       "number": "3.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2299230550",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容620",
+       "number": "3.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2640628820",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容621",
+       "number": "3.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7197964278",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容622",
+       "number": "3.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8183554695",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容623",
+       "number": "3.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9275180284",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容624",
+       "number": "3.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5880227302",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容625",
+       "number": "3.8",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2105320377",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容626",
+       "number": "3.9",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4502657701",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容627",
+       "number": "3.10",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5680120352",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容628",
+       "number": "3.11",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4331057468",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容629",
+       "number": "3.12",
+       "pending": 0
+      }
+     ],
+     "title": "内容630"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "4694242342",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容631",
+       "number": "4.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2375014623",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容632",
+       "number": "4.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9883299611",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容633",
+       "number": "4.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4160472561",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容634",
+       "number": "4.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7342309799",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容635",
+       "number": "4.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6559835973",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容636",
+       "number": "4.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5522439327",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容637",
+       "number": "4.7",
+       "pending": 0
+      }
+     ],
+     "title": "内容638"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "7717684818",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容639",
+       "number": "5.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2798773152",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容640",
+       "number": "5.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3832407618",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容641",
+       "number": "5.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3957626950",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容642",
+       "number": "5.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7903278941",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容643",
+       "number": "5.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3340232666",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容644",
+       "number": "5.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5590954638",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容645",
+       "number": "5.7",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9717435374",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容646",
+       "number": "5.8",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4111318850",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容647",
+       "number": "5.9",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4572559585",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容648",
+       "number": "5.10",
+       "pending": 0
+      }
+     ],
+     "title": "内容649"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8717707094",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容650",
+       "number": "6.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8380841928",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容651",
+       "number": "6.2",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3816086351",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容652",
+       "number": "6.3",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4580094583",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容653",
+       "number": "6.4",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2901643291",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容654",
+       "number": "6.5",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4581178178",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容655",
+       "number": "6.6",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8368901455",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容656",
+       "number": "6.7",
+       "pending": 0
+      }
+     ],
+     "title": "内容657"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8863329538",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容658",
+       "number": "7.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容658"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8992962235",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容659",
+       "number": "8.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容659"
+    }
+   ],
+   "pendingTotal": 0,
+   "sectionCount": 42,
+   "missingCount": 42,
+   "layout": "new",
+   "pageDone": 78,
+   "pageTotal": 78,
+   "pageSummaryText": "已完成任务点: 78/78"
+  },
+  {
+   "clazzId": "977918952",
+   "courseId": "836533200",
+   "href": "https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=836533200&clazzid=977918952&cpi=819791009&ismooc2=1&v=2",
+   "name": "课程B",
+   "percentText": "49%",
+   "personId": "819791009",
+   "progressText": "任务点进度: 69/139",
+   "done": 69,
+   "total": 139,
+   "percent": 49,
+   "chapters": [
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8789530715",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容660",
+       "number": "1.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容661"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8416551504",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容662",
+       "number": "2.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2767158657",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容663",
+       "number": "2.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1413347454",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容664",
+       "number": "2.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8828911284",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容665",
+       "number": "2.4",
+       "pending": 1
+      }
+     ],
+     "title": "内容666"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8012333058",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容667",
+       "number": "3.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6608395678",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容668",
+       "number": "3.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9792806959",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容669",
+       "number": "3.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4474029205",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容670",
+       "number": "3.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6690668045",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容671",
+       "number": "3.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5178655645",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容672",
+       "number": "3.6",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1130343769",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容673",
+       "number": "3.7",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9981248092",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容674",
+       "number": "3.8",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4640855435",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容675",
+       "number": "3.9",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8753496087",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容676",
+       "number": "3.10",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3367334625",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容677",
+       "number": "3.11",
+       "pending": 1
+      }
+     ],
+     "title": "内容678"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "4723582015",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容679",
+       "number": "4.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8364771677",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容680",
+       "number": "4.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9468882718",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容681",
+       "number": "4.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7247418162",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容682",
+       "number": "4.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2710896627",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容683",
+       "number": "4.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3154497722",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容684",
+       "number": "4.6",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6274783436",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容685",
+       "number": "4.7",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1699864502",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容686",
+       "number": "4.8",
+       "pending": 1
+      }
+     ],
+     "title": "内容687"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "4632193170",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容688",
+       "number": "5.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2287657121",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容689",
+       "number": "5.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4768533001",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容690",
+       "number": "5.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8008075224",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容691",
+       "number": "5.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6592148093",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容692",
+       "number": "5.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1040406852",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容693",
+       "number": "5.6",
+       "pending": 1
+      }
+     ],
+     "title": "内容694"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "9206000258",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容695",
+       "number": "6.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8803254621",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容696",
+       "number": "6.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8060361527",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容697",
+       "number": "6.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "6797562306",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容698",
+       "number": "6.4",
+       "pending": 1
+      }
+     ],
+     "title": "内容699"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3158071610",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容700",
+       "number": "7.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3864891242",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容701",
+       "number": "7.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3438550531",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容702",
+       "number": "7.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1260008097",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容703",
+       "number": "7.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5566458138",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容704",
+       "number": "7.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4846306744",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容705",
+       "number": "7.6",
+       "pending": 1
+      }
+     ],
+     "title": "内容706"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "6746571331",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容707",
+       "number": "8.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1161021117",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容708",
+       "number": "8.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5082136140",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容709",
+       "number": "8.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8215335596",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容710",
+       "number": "8.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9770875654",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容711",
+       "number": "8.5",
+       "pending": 1
+      }
+     ],
+     "title": "内容712"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "9075442961",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容713",
+       "number": "9.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1039819822",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容714",
+       "number": "9.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2815955394",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容715",
+       "number": "9.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9118026906",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容716",
+       "number": "9.4",
+       "pending": 1
+      }
+     ],
+     "title": "内容717"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "9395003215",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容718",
+       "number": "10.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7368536363",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容719",
+       "number": "10.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7195235923",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容720",
+       "number": "10.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2828483101",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容721",
+       "number": "10.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4420696308",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容722",
+       "number": "10.5",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7460813483",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容723",
+       "number": "10.6",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9394039544",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容724",
+       "number": "10.7",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9474138320",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容725",
+       "number": "10.8",
+       "pending": 1
+      }
+     ],
+     "title": "内容726"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3072157026",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容727",
+       "number": "11.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2233256739",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容728",
+       "number": "11.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "1140568947",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容729",
+       "number": "11.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8332506438",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容730",
+       "number": "11.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "7565269649",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容731",
+       "number": "11.5",
+       "pending": 1
+      }
+     ],
+     "title": "内容732"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "7422096289",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容733",
+       "number": "12.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "3056436307",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容734",
+       "number": "12.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "5532659250",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容735",
+       "number": "12.3",
+       "pending": 1
+      }
+     ],
+     "title": "内容736"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "2619233759",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容737",
+       "number": "13.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8458446855",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容738",
+       "number": "13.2",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2078897207",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容739",
+       "number": "13.3",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4780863224",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容740",
+       "number": "13.4",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8061566265",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容741",
+       "number": "13.5",
+       "pending": 1
+      }
+     ],
+     "title": "内容742"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1521563049",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容743",
+       "number": "14.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容744"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8145324450",
+       "hasCount": false,
+       "href": null,
+       "lockNote": null,
+       "name": "内容658",
+       "number": "15.1",
+       "pending": 0
+      }
+     ],
+     "title": "内容658"
+    }
+   ],
+   "pendingTotal": 70,
+   "sectionCount": 72,
+   "missingCount": 2,
+   "layout": "new",
+   "pageDone": 69,
+   "pageTotal": 139,
+   "pageSummaryText": "已完成任务点: 69/139"
+  },
+  {
+   "clazzId": "575709514",
+   "courseId": "445503459",
+   "href": "https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=445503459&clazzid=575709514&cpi=655902179&ismooc2=1&v=2",
+   "name": "课程D",
+   "percentText": null,
+   "personId": "655902179",
+   "progressText": null,
+   "done": null,
+   "total": null,
+   "percent": null,
+   "chapters": [
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "3194611578",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容745",
+       "number": "1.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "2100264231",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容746",
+       "number": "1.2",
+       "pending": 1
+      }
+     ],
+     "title": "内容747"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "5365547524",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容745",
+       "number": "2.1",
+       "pending": 2
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9211332274",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容746",
+       "number": "2.1.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容748"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "1265758857",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容749",
+       "number": "3.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8962855471",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容750",
+       "number": "3.1.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容751"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "8644843549",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容752",
+       "number": "4.1",
+       "pending": 1
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "9255025323",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容753",
+       "number": "4.1.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容754"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "9645077977",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容745",
+       "number": "5.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "8289236911",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容746",
+       "number": "5.1.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容755"
+    },
+    {
+     "layout": "new",
+     "sections": [
+      {
+       "ariaLabel": null,
+       "chapterId": "6860237092",
+       "hasCount": false,
+       "href": null,
+       "lockNote": "",
+       "name": "内容745",
+       "number": "6.1",
+       "pending": 0
+      },
+      {
+       "ariaLabel": null,
+       "chapterId": "4915960726",
+       "hasCount": true,
+       "href": null,
+       "lockNote": "",
+       "name": "内容746",
+       "number": "6.1.1",
+       "pending": 1
+      }
+     ],
+     "title": "内容756"
+    }
+   ],
+   "pendingTotal": 10,
+   "sectionCount": 12,
+   "missingCount": 3,
+   "layout": "new"
+  }
+ ]
+}

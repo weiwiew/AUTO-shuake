@@ -1,0 +1,23 @@
+{
+ "kid": "4502657701",
+ "workid": "9ff6ede7225ea93c5e7a4ffe1b868f0f",
+ "jobid": "work-9ff6ede7225ea93c5e7a4ffe1b868f0f",
+ "course": "课程H",
+ "section": "内容2054",
+ "quiz": "内容627",
+ "note": "第 1 题单选、第 2 题多选。选项和「提交」都由你本人点 —— 工具不会替你交卷。",
+ "answers": {
+  "1": {
+   "answer": "B",
+   "text": "内容2066",
+   "explain": "内容2067",
+   "confidence": "high"
+  },
+  "2": {
+   "answer": "ABD",
+   "text": "内容2068",
+   "explain": "内容2069",
+   "confidence": "medium"
+  }
+ }
+}

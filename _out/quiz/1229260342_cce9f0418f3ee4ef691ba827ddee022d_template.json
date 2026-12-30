@@ -1,0 +1,29 @@
+{
+ "kid": "1229260342",
+ "workid": "cce9f0418f3ee4ef691ba827ddee022d",
+ "jobid": "work-cce9f0418f3ee4ef691ba827ddee022d",
+ "course": "课程H",
+ "section": "内容1957",
+ "quiz": "内容1941",
+ "note": "解析仅供参考；勾选和「提交」都由你本人操作 —— 工具不会替你交卷。",
+ "answers": {
+  "1": {
+   "answer": "",
+   "text": "",
+   "explain": "",
+   "confidence": "high"
+  },
+  "2": {
+   "answer": "",
+   "text": "",
+   "explain": "",
+   "confidence": "high"
+  },
+  "3": {
+   "answer": "",
+   "text": "",
+   "explain": "",
+   "confidence": "high"
+  }
+ }
+}

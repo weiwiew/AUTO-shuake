@@ -1,0 +1,115 @@
+{
+ "kid": "2640628820",
+ "course": "课程H",
+ "section": "内容2010",
+ "unit": "内容630",
+ "entry": {
+  "kid": "2640628820",
+  "card": 1,
+  "jobid": "work-6658b738b31ef38c8fcf8f66030880b4",
+  "workid": "6658b738b31ef38c8fcf8f66030880b4",
+  "worktype": "workA",
+  "title": "内容621",
+  "enc": "e38f95cfb8826b5195fa8f90cc94128e",
+  "done": false,
+  "answer_url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=883227242&workAnswerId=26615711&workId=79836323&api=1&knowledgeid=2640628820&classId=591017525&oldWorkId=6658b738b31ef38c8fcf8f66030880b4&jobid=work-6658b738b31ef38c8fcf8f66030880b4&type=&isphone=false&submit=false&enc=e38f95cfb8826b5195fa8f90cc94128e&cpi=819791009&mooc2=1&skipHeader=true&originJobId=work-6658b738b31ef38c8fcf8f66030880b4&fromType=&wMicroNodeId=0",
+  "ktoken": "2978cc7b1ad63e65da46fb682cf38cc6"
+ },
+ "url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=883227242&workAnswerId=26615711&workId=79836323&api=1&knowledgeid=2640628820&classId=591017525&oldWorkId=6658b738b31ef38c8fcf8f66030880b4&jobid=work-6658b738b31ef38c8fcf8f66030880b4&type=&isphone=false&submit=false&enc=e38f95cfb8826b5195fa8f90cc94128e&cpi=819791009&mooc2=1&skipHeader=true&originJobId=work-6658b738b31ef38c8fcf8f66030880b4&fromType=&wMicroNodeId=0",
+ "title": "内容1941",
+ "heads": [
+  "内容2011",
+  "内容1967"
+ ],
+ "count": 3,
+ "shots": [
+  "./_out\\shots\\quiz_2640628820_6658b738b31ef38c8fcf8f66030880b4.png",
+  "./_out\\shots\\quiz_2640628820_6658b738b31ef38c8fcf8f66030880b4_q1.png",
+  "./_out\\shots\\quiz_2640628820_6658b738b31ef38c8fcf8f66030880b4_q2.png",
+  "./_out\\shots\\quiz_2640628820_6658b738b31ef38c8fcf8f66030880b4_q3.png"
+ ],
+ "questions": [
+  {
+   "n": "1",
+   "type": "【单选题】",
+   "stem": "内容2012",
+   "stemRaw": "内容2012",
+   "options": [
+    {
+     "letter": "A",
+     "text": "内容2013",
+     "textRaw": "内容2013"
+    },
+    {
+     "letter": "B",
+     "text": "内容2014",
+     "textRaw": "内容2014"
+    },
+    {
+     "letter": "C",
+     "text": "内容2015",
+     "textRaw": "内容2015"
+    },
+    {
+     "letter": "D",
+     "text": "内容2016",
+     "textRaw": "内容2016"
+    }
+   ],
+   "inputs": [],
+   "qid": "572675424"
+  },
+  {
+   "n": "2",
+   "type": "【单选题】",
+   "stem": "内容2017",
+   "stemRaw": "内容2017",
+   "options": [
+    {
+     "letter": "A",
+     "text": "内容2018",
+     "textRaw": "内容2018"
+    },
+    {
+     "letter": "B",
+     "text": "内容2019",
+     "textRaw": "内容2019"
+    },
+    {
+     "letter": "C",
+     "text": "内容2020",
+     "textRaw": "内容2020"
+    },
+    {
+     "letter": "D",
+     "text": "内容2021",
+     "textRaw": "内容2021"
+    }
+   ],
+   "inputs": [],
+   "qid": "376601447"
+  },
+  {
+   "n": "3",
+   "type": "【判断题】",
+   "stem": "内容2022",
+   "stemRaw": "内容2022",
+   "options": [
+    {
+     "letter": "true",
+     "text": "对",
+     "textRaw": "对"
+    },
+    {
+     "letter": "false",
+     "text": "错",
+     "textRaw": "错"
+    }
+   ],
+   "inputs": [],
+   "qid": "778698774"
+  }
+ ],
+ "hints": [],
+ "fontMapSize": 0
+}

@@ -1,0 +1,61 @@
+{
+ "kid": "7717684818",
+ "course": "课程H",
+ "section": "内容2137",
+ "unit": "内容649",
+ "entry": {
+  "kid": "7717684818",
+  "card": 1,
+  "jobid": "work-2c254bd2e539e86b23693f917c905fe2",
+  "workid": "2c254bd2e539e86b23693f917c905fe2",
+  "worktype": "workA",
+  "title": "内容639",
+  "enc": "0468edb41727297cd91517507a421093",
+  "done": false,
+  "answer_url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=883227242&workId=79077570&api=1&knowledgeid=7717684818&classId=591017525&oldWorkId=2c254bd2e539e86b23693f917c905fe2&jobid=work-2c254bd2e539e86b23693f917c905fe2&type=&isphone=false&enc=0468edb41727297cd91517507a421093&cpi=819791009&mooc2=1&skipHeader=true&originJobId=work-2c254bd2e539e86b23693f917c905fe2&fromType=&wMicroNodeId=0",
+  "ktoken": "d6fb9fbbf2d96050ace4d1040b58532f"
+ },
+ "url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=883227242&workId=79077570&api=1&knowledgeid=7717684818&classId=591017525&oldWorkId=2c254bd2e539e86b23693f917c905fe2&jobid=work-2c254bd2e539e86b23693f917c905fe2&type=&isphone=false&enc=0468edb41727297cd91517507a421093&cpi=819791009&mooc2=1&skipHeader=true&originJobId=work-2c254bd2e539e86b23693f917c905fe2&fromType=&wMicroNodeId=0",
+ "title": "内容1941",
+ "heads": [
+  "内容1966"
+ ],
+ "count": 1,
+ "shots": [
+  "./_out\\shots\\quiz_7717684818_2c254bd2e539e86b23693f917c905fe2.png"
+ ],
+ "questions": [
+  {
+   "n": "1",
+   "type": "【多选题】",
+   "stem": "内容2138",
+   "stemRaw": "内容2138",
+   "options": [
+    {
+     "letter": "",
+     "text": "内容2139",
+     "textRaw": "内容2139"
+    },
+    {
+     "letter": "",
+     "text": "内容2140",
+     "textRaw": "内容2140"
+    },
+    {
+     "letter": "",
+     "text": "内容2141",
+     "textRaw": "内容2141"
+    },
+    {
+     "letter": "",
+     "text": "内容2142",
+     "textRaw": "内容2142"
+    }
+   ],
+   "inputs": [],
+   "qid": "867807800"
+  }
+ ],
+ "hints": [],
+ "fontMapSize": 0
+}

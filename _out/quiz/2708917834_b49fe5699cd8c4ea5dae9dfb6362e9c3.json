@@ -1,0 +1,82 @@
+{
+ "kid": "2708917834",
+ "course": "课程A",
+ "section": "内容33",
+ "unit": "内容510",
+ "entry": {
+  "kid": "2708917834",
+  "card": 0,
+  "jobid": "work-b49fe5699cd8c4ea5dae9dfb6362e9c3",
+  "workid": "b49fe5699cd8c4ea5dae9dfb6362e9c3",
+  "worktype": "workA",
+  "title": "内容2027",
+  "enc": "ed18d1150d059d401e3e374f493ab9c3",
+  "done": false,
+  "answer_url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=300575395&workAnswerId=82929986&workId=38345193&api=1&knowledgeid=2708917834&classId=666906414&oldWorkId=b49fe5699cd8c4ea5dae9dfb6362e9c3&jobid=work-b49fe5699cd8c4ea5dae9dfb6362e9c3&type=&isphone=false&submit=false&enc=ed18d1150d059d401e3e374f493ab9c3&cpi=781720129&mooc2=1&skipHeader=true&originJobId=work-b49fe5699cd8c4ea5dae9dfb6362e9c3&fromType=&wMicroNodeId=0",
+  "ktoken": "6e37dd92c719c57fb59153b86ec19117"
+ },
+ "url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=300575395&workAnswerId=82929986&workId=38345193&api=1&knowledgeid=2708917834&classId=666906414&oldWorkId=b49fe5699cd8c4ea5dae9dfb6362e9c3&jobid=work-b49fe5699cd8c4ea5dae9dfb6362e9c3&type=&isphone=false&submit=false&enc=ed18d1150d059d401e3e374f493ab9c3&cpi=781720129&mooc2=1&skipHeader=true&originJobId=work-b49fe5699cd8c4ea5dae9dfb6362e9c3&fromType=&wMicroNodeId=0",
+ "title": "内容1941",
+ "heads": [
+  "内容2028"
+ ],
+ "count": 3,
+ "shots": [
+  "./_out\\shots\\quiz_2708917834_b49fe5699cd8c4ea5dae9dfb6362e9c3.png",
+  "./_out\\shots\\quiz_2708917834_b49fe5699cd8c4ea5dae9dfb6362e9c3_q1.png",
+  "./_out\\shots\\quiz_2708917834_b49fe5699cd8c4ea5dae9dfb6362e9c3_q2.png",
+  "./_out\\shots\\quiz_2708917834_b49fe5699cd8c4ea5dae9dfb6362e9c3_q3.png"
+ ],
+ "questions": [
+  {
+   "n": "1",
+   "type": "【简答题】",
+   "stem": "内容2029",
+   "stemRaw": "内容2029",
+   "options": [],
+   "inputs": [
+    {
+     "tag": "textarea",
+     "name": "内容2030",
+     "placeholder": "",
+     "value": ""
+    }
+   ],
+   "qid": "352676998"
+  },
+  {
+   "n": "2",
+   "type": "【简答题】",
+   "stem": "内容2031",
+   "stemRaw": "内容2031",
+   "options": [],
+   "inputs": [
+    {
+     "tag": "textarea",
+     "name": "内容2032",
+     "placeholder": "",
+     "value": ""
+    }
+   ],
+   "qid": "511002225"
+  },
+  {
+   "n": "3",
+   "type": "【简答题】",
+   "stem": "内容2033",
+   "stemRaw": "内容2033",
+   "options": [],
+   "inputs": [
+    {
+     "tag": "textarea",
+     "name": "内容2034",
+     "placeholder": "",
+     "value": ""
+    }
+   ],
+   "qid": "811238568"
+  }
+ ],
+ "hints": [],
+ "fontMapSize": 0
+}

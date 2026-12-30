@@ -1,0 +1,65 @@
+{
+ "kid": "7135621065",
+ "course": "课程A",
+ "section": "内容36",
+ "unit": "内容510",
+ "entry": {
+  "kid": "7135621065",
+  "card": 0,
+  "jobid": "work-3d1cfe0f71dd1e4fc80d121608f0e0bb",
+  "workid": "3d1cfe0f71dd1e4fc80d121608f0e0bb",
+  "worktype": "workA",
+  "title": "内容2116",
+  "enc": "84c23a99d68ae7744649b854416ff6f1",
+  "done": false,
+  "answer_url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=300575395&workAnswerId=53182325&workId=23722417&api=1&knowledgeid=7135621065&classId=666906414&oldWorkId=3d1cfe0f71dd1e4fc80d121608f0e0bb&jobid=work-3d1cfe0f71dd1e4fc80d121608f0e0bb&type=&isphone=false&submit=false&enc=84c23a99d68ae7744649b854416ff6f1&cpi=781720129&mooc2=1&skipHeader=true&originJobId=work-3d1cfe0f71dd1e4fc80d121608f0e0bb&fromType=&wMicroNodeId=0",
+  "ktoken": "da8e3ea42f3774f9298c81e4bd501287"
+ },
+ "url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=300575395&workAnswerId=53182325&workId=23722417&api=1&knowledgeid=7135621065&classId=666906414&oldWorkId=3d1cfe0f71dd1e4fc80d121608f0e0bb&jobid=work-3d1cfe0f71dd1e4fc80d121608f0e0bb&type=&isphone=false&submit=false&enc=84c23a99d68ae7744649b854416ff6f1&cpi=781720129&mooc2=1&skipHeader=true&originJobId=work-3d1cfe0f71dd1e4fc80d121608f0e0bb&fromType=&wMicroNodeId=0",
+ "title": "内容1941",
+ "heads": [
+  "内容2117"
+ ],
+ "count": 2,
+ "shots": [
+  "./_out\\shots\\quiz_7135621065_3d1cfe0f71dd1e4fc80d121608f0e0bb.png",
+  "./_out\\shots\\quiz_7135621065_3d1cfe0f71dd1e4fc80d121608f0e0bb_q1.png",
+  "./_out\\shots\\quiz_7135621065_3d1cfe0f71dd1e4fc80d121608f0e0bb_q2.png"
+ ],
+ "questions": [
+  {
+   "n": "1",
+   "type": "【简答题】",
+   "stem": "内容2118",
+   "stemRaw": "内容2118",
+   "options": [],
+   "inputs": [
+    {
+     "tag": "textarea",
+     "name": "内容2119",
+     "placeholder": "",
+     "value": ""
+    }
+   ],
+   "qid": "100563605"
+  },
+  {
+   "n": "2",
+   "type": "【简答题】",
+   "stem": "内容2120",
+   "stemRaw": "内容2120",
+   "options": [],
+   "inputs": [
+    {
+     "tag": "textarea",
+     "name": "内容2121",
+     "placeholder": "",
+     "value": ""
+    }
+   ],
+   "qid": "721718191"
+  }
+ ],
+ "hints": [],
+ "fontMapSize": 0
+}

@@ -1,0 +1,62 @@
+{
+ "kid": "9883299611",
+ "course": "课程H",
+ "section": "内容2178",
+ "unit": "内容638",
+ "entry": {
+  "kid": "9883299611",
+  "card": 1,
+  "jobid": "work-9237c176e18c9445d13a33b1d0bbbfb0",
+  "workid": "9237c176e18c9445d13a33b1d0bbbfb0",
+  "worktype": "workA",
+  "title": "内容633",
+  "enc": "948c59e007280f43762da8223b465db4",
+  "done": false,
+  "answer_url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=883227242&workAnswerId=15794670&workId=99879932&api=1&knowledgeid=9883299611&classId=591017525&oldWorkId=9237c176e18c9445d13a33b1d0bbbfb0&jobid=work-9237c176e18c9445d13a33b1d0bbbfb0&type=&isphone=false&submit=false&enc=948c59e007280f43762da8223b465db4&cpi=819791009&mooc2=1&skipHeader=true&originJobId=work-9237c176e18c9445d13a33b1d0bbbfb0&fromType=&wMicroNodeId=0",
+  "ktoken": "12c9d3361ce6e2571c6e981a2dd3d98e"
+ },
+ "url": "https://mooc1.chaoxing.com/mooc-ans/work/doHomeWorkNew?courseId=883227242&workAnswerId=15794670&workId=99879932&api=1&knowledgeid=9883299611&classId=591017525&oldWorkId=9237c176e18c9445d13a33b1d0bbbfb0&jobid=work-9237c176e18c9445d13a33b1d0bbbfb0&type=&isphone=false&submit=false&enc=948c59e007280f43762da8223b465db4&cpi=819791009&mooc2=1&skipHeader=true&originJobId=work-9237c176e18c9445d13a33b1d0bbbfb0&fromType=&wMicroNodeId=0",
+ "title": "内容1941",
+ "heads": [
+  "内容1978"
+ ],
+ "count": 1,
+ "shots": [
+  "./_out\\shots\\quiz_9883299611_9237c176e18c9445d13a33b1d0bbbfb0.png",
+  "./_out\\shots\\quiz_9883299611_9237c176e18c9445d13a33b1d0bbbfb0_q1.png"
+ ],
+ "questions": [
+  {
+   "n": "1",
+   "type": "【单选题】",
+   "stem": "内容2179",
+   "stemRaw": "内容2179",
+   "options": [
+    {
+     "letter": "A",
+     "text": "45",
+     "textRaw": "45"
+    },
+    {
+     "letter": "B",
+     "text": "50",
+     "textRaw": "50"
+    },
+    {
+     "letter": "C",
+     "text": "55",
+     "textRaw": "55"
+    },
+    {
+     "letter": "D",
+     "text": "60",
+     "textRaw": "60"
+    }
+   ],
+   "inputs": [],
+   "qid": "458457947"
+  }
+ ],
+ "hints": [],
+ "fontMapSize": 0
+}

@@ -1,0 +1,17 @@
+{
+ "kid": "4694242342",
+ "workid": "412fa2e52b242c11a037cac36d9400bd",
+ "jobid": "work-412fa2e52b242c11a037cac36d9400bd",
+ "course": "课程H",
+ "section": "内容2070",
+ "quiz": "内容631",
+ "note": "判断题：A=对，B=错。选项和「提交」都由你本人点 —— 工具不会替你交卷。",
+ "answers": {
+  "1": {
+   "answer": "B",
+   "text": "错",
+   "explain": "内容2072",
+   "confidence": "high"
+  }
+ }
+}
